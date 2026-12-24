@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.DS_Store
+
+# The launch film is a local project. It is not part of the repo.
+video/
