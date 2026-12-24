@@ -62,6 +62,15 @@ for code in codes:
     if not any(n.startswith("emote.") for n in typed(f"x {code}")):
         failures.append(f"{code} did not become an icon when typed")
 
+# ss20 is the off switch, so with it every shortcode must stay as text.
+for code in codes:
+    buffer = hb.Buffer()
+    buffer.add_str(code)
+    buffer.guess_segment_properties()
+    hb.shape(font, buffer, {"ss20": True})
+    if any(font.glyph_to_string(i.codepoint).startswith("emote.") for i in buffer.glyph_infos):
+        failures.append(f"{code} became an icon with ss20 on")
+
 for text in CONTROLS:
     names, width = shape(text)
     if any(n.startswith("emote.") for n in names) or width != cell * len(text):
