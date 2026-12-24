@@ -83,9 +83,9 @@ body {
   font: 16px/1.65 var(--sans);
   -webkit-font-smoothing: antialiased;
 }
-.mono { font-family: var(--mono); font-kerning: none; }
-.plain { font-feature-settings: "rlig" 0; }
-code { font-family: var(--mono); font-size: 0.92em; font-feature-settings: "rlig" 0; }
+.mono { font-family: var(--mono); }
+.plain { font-feature-settings: "ss20" 1; }
+code { font-family: var(--mono); font-size: 0.92em; font-feature-settings: "ss20" 1; }
 p { margin: 0; color: var(--ink-2); text-wrap: pretty; }
 a { color: var(--ink); text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px; transition: all 150ms; }
 a:hover { text-decoration-color: var(--ink-faint); }
@@ -204,20 +204,20 @@ h1 span { color: var(--ink-3); }
 .bar dl { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-family: var(--mono); font-size: 13px; }
 .bar dl div { display: flex; gap: 6px; }
 .bar dt { color: var(--ink-faint); }
-.bar dd { margin: 0; color: var(--ink-2); font-feature-settings: "rlig" 0; }
+.bar dd { margin: 0; color: var(--ink-2); font-feature-settings: "ss20" 1; }
 .rule { width: 1px; height: 16px; background: var(--stroke-strong); }
 
 /* Specimen */
 .specimen { margin-top: 48px; }
 .stage { display: flex; flex-direction: column; align-items: center; padding: 32px 16px; }
-.glyph { position: relative; font-family: var(--mono); font-kerning: none; font-size: 104px; line-height: 1; white-space: nowrap; }
+.glyph { position: relative; font-family: var(--mono); font-size: 104px; line-height: 1; white-space: nowrap; }
 @media (max-width: 600px) { .glyph { font-size: 60px; } }
 /* One column per monospace cell, so the guides show how wide the icon is. */
 .glyph .cells { position: absolute; inset: -10px 0; background-image: repeating-linear-gradient(to right, var(--stroke-strong) 0 1px, transparent 1px 1ch); border-right: 1px solid var(--stroke-strong); pointer-events: none; }
 .glyph .word { position: relative; }
-.glyph.text .word { font-feature-settings: "rlig" 0; }
+.glyph.text .word { font-feature-settings: "ss20" 1; }
 .pill { display: flex; flex-direction: column; align-items: center; font: 12px/1 var(--mono); color: var(--ink-3); white-space: nowrap; pointer-events: none; }
-.pill span { padding: 6px 10px; border-radius: 999px; background: var(--inset); box-shadow: 0 0 0 1px var(--stroke); font-feature-settings: "rlig" 0; }
+.pill span { padding: 6px 10px; border-radius: 999px; background: var(--inset); box-shadow: 0 0 0 1px var(--stroke); font-feature-settings: "ss20" 1; }
 .pill i { width: 1px; height: 14px; border-left: 1px dashed var(--stroke-strong); }
 .pill.bottom { flex-direction: column-reverse; }
 .toggle { display: inline-flex; padding: 3px; border-radius: 999px; background: var(--surface); box-shadow: 0 0 0 1px var(--stroke); }
@@ -239,7 +239,7 @@ h2 { margin: 0 0 12px; font-size: 24px; line-height: 1.25; font-weight: 600; let
 textarea.field {
   display: block; width: 100%; margin: 0; padding: 20px;
   border: 0; border-radius: 0; background: var(--surface); color: var(--ink);
-  font-family: var(--mono); font-kerning: none; font-size: 22px; line-height: 1.6;
+  font-family: var(--mono); font-size: 22px; line-height: 1.6;
   min-height: 320px; resize: none; transition: all 200ms;
 }
 textarea.field::placeholder { font-size: 22px; color: var(--ink-faint); }
@@ -299,10 +299,10 @@ input.field::placeholder { font-size: 14px; color: var(--ink-faint); }
 .tile:hover { background: var(--hover); }
 .tile:active { transform: scale(0.98); }
 /* The icon glyph is as wide as its shortcode. A fixed box centers it and clips the empty sides. */
-.tile .icon { font-family: var(--mono); font-kerning: none; font-size: 22px; width: 30px; flex-shrink: 0; display: flex; justify-content: center; overflow: hidden; white-space: nowrap; }
+.tile .icon { font-family: var(--mono); font-size: 22px; width: 30px; flex-shrink: 0; display: flex; justify-content: center; overflow: hidden; white-space: nowrap; }
 .tile .label { min-width: 0; display: grid; }
 .tile .code, .tile .desc { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.tile .code { font: 13px var(--mono); font-feature-settings: "rlig" 0; }
+.tile .code { font: 13px var(--mono); font-feature-settings: "ss20" 1; }
 .tile .desc { font-size: 12px; color: var(--ink-3); transition: all 150ms; }
 .tile[data-copied] .desc { color: var(--ink); }
 .empty { padding: 40px 0; text-align: center; font-size: 14px; color: var(--ink-3); }
@@ -316,7 +316,7 @@ input.field::placeholder { font-size: 14px; color: var(--ink-faint); }
 .steps p { font-size: 14px; }
 
 /* Install */
-pre { margin: 0; padding: 16px 20px; overflow-x: auto; font: 13px/1.75 var(--mono); font-feature-settings: "rlig" 0; color: var(--ink-2); }
+pre { margin: 0; padding: 16px 20px; overflow-x: auto; font: 13px/1.75 var(--mono); font-feature-settings: "ss20" 1; color: var(--ink-2); }
 .file { display: flex; align-items: center; gap: 8px; font: 13px var(--mono); color: var(--ink-3); }
 
 /* FAQ */
@@ -356,7 +356,7 @@ footer { margin-top: 128px; padding-top: 48px; border-top: 1px solid var(--strok
 .credits a:hover { color: var(--ink); }
 /* The wordmark is 12 cells (a 2-cell icon and ten letters), sized so it fills the footer width. Each cell is 0.6em. The icon's side bearing spaces it from the text. */
 .wordmark {
-  margin: 48px 0 -0.16em; font-family: var(--mono); font-kerning: none; font-size: calc(100cqi / 12 / 0.6);
+  margin: 48px 0 -0.16em; font-family: var(--mono); font-size: calc(100cqi / 12 / 0.6);
   line-height: 1; letter-spacing: 0; white-space: nowrap; color: var(--ink); user-select: none; overflow: hidden;
   mask-image: linear-gradient(to bottom, black 45%, transparent 100%);
 }
@@ -504,11 +504,11 @@ Tests :check: Lint :check: Types :x:
 
   <section id="install" aria-labelledby="install-h">
     <h2 id="install-h">Install</h2>
-    <p class="section-lede">On the web, put the WOFF2 next to your stylesheet. On a computer, install the TTF and select Emote Mono in your terminal or editor.</p>
+    <p class="section-lede">Link the stylesheet from the CDN, or <code>npm install emote-mono</code> and import <code>emote-mono/css</code>. To let an AI agent set it up, tell it to read <a href="https://github.com/SanyamPunia/emote-mono/blob/main/skills/emote-mono/SKILL.md">SKILL.md</a>.</p>
     <div class="card">
       <div class="panel">
         <div class="bar">
-          <span class="file">styles.css</span>
+          <span class="file">index.html</span>
           <button class="btn sm copy" id="copy-css" type="button">
             <span class="swap" aria-hidden="true">
               <svg class="i idle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
@@ -517,15 +517,11 @@ Tests :check: Lint :check: Types :x:
             <span class="label" data-label="Copy">Copy</span>
           </button>
         </div>
-<pre id="css">@font-face {
-  font-family: "Emote Mono";
-  src: url("./EmoteMono.woff2") format("woff2");
-}
+<pre id="css">&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/SanyamPunia/emote-mono@v1.0.0/site/emote-mono.css"&gt;
 
-pre, code, textarea {
-  font-family: "Emote Mono", monospace;
-  font-kerning: none;
-}</pre>
+&lt;style&gt;
+  pre, code, textarea { font-family: "Emote Mono", ui-monospace, monospace; }
+&lt;/style&gt;</pre>
       </div>
     </div>
   </section>
@@ -542,11 +538,11 @@ pre, code, textarea {
     </details>
     <details>
       <summary>Which apps show the colors?<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-      <p>Chrome, Firefox and Safari draw COLRv0 color glyphs. Apps without color font support draw the icons in one color.</p>
+      <p>Tested in Chromium, Firefox 144 and WebKit 26, the engine behind Safari. All three draw the color icons. Apps without color font support draw them in one color.</p>
     </details>
     <details>
       <summary>Can I show the plain text in one place?<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-      <p>Yes. Set <code>font-feature-settings: "rlig" 0</code> on that element.</p>
+      <p>Yes. Set <code>font-feature-settings: "ss20" 1</code> on that element. It works in every browser. Turning off <code>rlig</code> does not work in Safari.</p>
     </details>
     <details>
       <summary>Does uppercase work?<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
