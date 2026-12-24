@@ -205,6 +205,12 @@ h1 span { color: var(--ink-3); }
 .bar dl div { display: flex; gap: 6px; }
 .bar dt { color: var(--ink-faint); }
 .bar dd { margin: 0; color: var(--ink-2); font-feature-settings: "ss20" 1; }
+@media (max-width: 480px) {
+  /* The specimen bar keeps one line on phones: the feature name goes, the input stays. */
+  .bar dl .rule, .bar dl div:nth-of-type(2) { display: none; }
+  .bar { flex-wrap: wrap; }
+  .range input { width: 88px; }
+}
 .rule { width: 1px; height: 16px; background: var(--stroke-strong); }
 
 /* Specimen */
@@ -243,6 +249,10 @@ textarea.field {
   min-height: 320px; resize: none; transition: all 200ms;
 }
 textarea.field::placeholder { font-size: 22px; color: var(--ink-faint); }
+@media (max-width: 600px) {
+  textarea.field { font-size: 16px; padding: 16px; min-height: 260px; }
+  textarea.field::placeholder { font-size: 16px; }
+}
 textarea.field:focus-visible { outline: none; box-shadow: none; }
 .range { display: flex; align-items: center; gap: 10px; font: 13px var(--mono); color: var(--ink-3); }
 .range input { width: 120px; accent-color: var(--ink); cursor: pointer; }
@@ -255,6 +265,11 @@ textarea.field:focus-visible { outline: none; box-shadow: none; }
 .query .search { flex: 1; min-width: 0; }
 .query .toggle { flex-shrink: 0; height: 40px; align-items: center; padding: 0 4px; }
 .query .toggle button { height: 32px; }
+@media (max-width: 480px) {
+  /* The source toggle moves under the search field, so the placeholder is not cut off. */
+  .query { flex-direction: column; align-items: stretch; }
+  .query .toggle { align-self: flex-start; }
+}
 .search kbd { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); display: grid; place-items: center; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 6px; box-shadow: 0 0 0 1px var(--stroke-strong); font: 12px var(--mono); color: var(--ink-faint); pointer-events: none; transition: all 150ms; }
 .search:focus-within kbd { opacity: 0; }
 .search { position: relative; }
@@ -354,13 +369,14 @@ footer { margin-top: 128px; padding-top: 48px; border-top: 1px solid var(--strok
 .credits { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--stroke); font-size: 13px; color: var(--ink-faint); }
 .credits a { color: var(--ink-3); }
 .credits a:hover { color: var(--ink); }
-/* The wordmark is 12 cells (a 2-cell icon and ten letters), sized so it fills the footer width. Each cell is 0.6em. The icon's side bearing spaces it from the text. */
+/* The wordmark is 12 cells (the 2-cell logo and ten letters), sized so it fills the footer width. Each cell is 0.6em. */
 .wordmark {
   margin: 48px 0 -0.16em; font-family: var(--mono); font-size: calc(100cqi / 12 / 0.6);
   line-height: 1; letter-spacing: 0; white-space: nowrap; color: var(--ink); user-select: none; overflow: hidden;
   mask-image: linear-gradient(to bottom, black 45%, transparent 100%);
 }
-.wordmark .icon { display: inline-block; }
+.wordmark .logo { display: inline-flex; justify-content: flex-start; width: 1.2em; height: 0.72em; vertical-align: -0.02em; }
+.wordmark .logo svg { height: 100%; width: auto; }
 
 .toast {
   position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 8px);
@@ -572,7 +588,7 @@ Tests :check: Lint :check: Types :x:
       </div>
     </div>
     <p class="credits">Glyphs from <a href="https://github.com/vercel/geist-font">Geist Mono</a> by Vercel and basement.studio, SIL Open Font License 1.1. Icons from <a href="https://github.com/jdecked/twemoji">Twemoji</a> by Twitter, Inc. and contributors, CC BY 4.0, converted to color glyphs. Shortcodes from <a href="https://github.com/github/gemoji">gemoji</a> and <a href="https://gitmoji.dev">gitmoji</a>, MIT.</p>
-    <div class="wordmark" aria-hidden="true"><span class="icon" id="wm-icon">:sparkles:</span>Emote Mono</div>
+    <div class="wordmark" aria-hidden="true"><span class="logo"><svg viewBox="46 22 36 84"><path fill="currentColor" d="M50.98 50.93A17 17 0 1 1 77.02 50.93C73.35 55.3 70 59.1 70 64C70 68.9 73.35 72.7 77.02 77.07A17 17 0 1 1 50.98 77.07C54.65 72.7 58 68.9 58 64C58 59.1 54.65 55.3 50.98 50.93Z"/></svg></span>Emote Mono</div>
   </footer>
 </main>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -708,10 +724,13 @@ document.querySelectorAll('.specimen .toggle button').forEach(button => button.a
 }))
 
 const playground = $('playground')
-$('size').addEventListener('input', e => {
-  playground.style.fontSize = `${e.target.value}px`
-  $('size-out').textContent = `${e.target.value}px`
-})
+function setSize(px) {
+  playground.style.fontSize = `${px}px`
+  $('size-out').textContent = `${px}px`
+}
+$('size').addEventListener('input', e => setSize(e.target.value))
+// Phones start smaller, so the sample lines do not wrap.
+if (matchMedia('(max-width: 600px)').matches) { $('size').value = 16; setSize(16) }
 async function copyButton(button, text) {
   try {
     await navigator.clipboard.writeText(text)
@@ -765,19 +784,6 @@ addEventListener('scroll', markSection, { passive: true })
 addEventListener('resize', markSection)
 markSection()
 
-// The footer wordmark cycles its icon while it is on screen. The font draws each shortcode.
-const WORDMARK = [':sparkles:', ':fire:', ':rocket:', ':zap:', ':tada:', ':heart:', ':eyes:', ':art:', ':bug:', ':100:']
-const wmIcon = $('wm-icon')
-let wmTimer, wmIndex = 0
-new IntersectionObserver(([entry]) => {
-  clearInterval(wmTimer)
-  if (!entry.isIntersecting || matchMedia('(prefers-reduced-motion: reduce)').matches) return
-  wmTimer = setInterval(() => {
-    wmIndex = (wmIndex + 1) % WORDMARK.length
-    wmIcon.textContent = WORDMARK[wmIndex]
-    wmIcon.animate([{ opacity: 0, transform: 'translateY(8%) scale(0.92)', filter: 'blur(4px)' }, { opacity: 1, transform: 'none', filter: 'none' }], { duration: 200, easing: 'cubic-bezier(0.23, 1, 0.32, 1)' })
-  }, 1800)
-}).observe(wmIcon)
 
 // The brand scrolls to the top without leaving #top in the URL.
 document.querySelector('.brand').addEventListener('click', e => {
