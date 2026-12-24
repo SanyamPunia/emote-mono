@@ -18,7 +18,6 @@ A font that draws emoji shortcodes as color icons through an OpenType `rlig` lig
 - `licenses/` holds the OFL, CC BY 4.0 and MIT texts. The build copies them into `site/`. The root `LICENSE` is the OFL with the Geist and Emote Mono copyright lines, so GitHub and npm detect the license.
 - `skills/emote-mono/SKILL.md` is the setup guide for AI agents. It must work on its own, so it repeats the README's setup snippets. Change the snippets in both files together.
 - `package.json` publishes the font, the stylesheet, the shortcode list, the licenses and the skill to npm as `emote-mono`.
-- `.github/workflows/pages.yml` publishes `site/` to GitHub Pages on every push to `main`.
 - `video/` is a local launch film. It is gitignored and has its own `CLAUDE.md`.
 
 ## Conventions

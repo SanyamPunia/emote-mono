@@ -4,7 +4,7 @@
   "description": "A monospace font that uses OpenType ligatures to draw emoji shortcodes like :fire: as color icons, without JavaScript.",
   "license": "OFL-1.1",
   "author": "SanyamPunia",
-  "homepage": "https://sanyampunia.github.io/emote-mono/",
+  "homepage": "https://github.com/SanyamPunia/emote-mono#readme",
   "repository": { "type": "git", "url": "git+https://github.com/SanyamPunia/emote-mono.git" },
   "keywords": ["font", "monospace", "emoji", "shortcodes", "ligatures", "color-font", "gitmoji", "opentype"],
   "files": [
