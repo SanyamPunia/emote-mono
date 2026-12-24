@@ -2,7 +2,7 @@
 
 A monospace font that uses OpenType ligatures to draw emoji shortcodes like `:fire:` as color icons, without JavaScript. The text stays plain, so copy, search and screen readers still get `:fire:`.
 
-Try it at [emote-mono.vercel.app](https://emote-mono.vercel.app). The page has a playground and a searchable list of every shortcode.
+Try it at [emote-mono.sanyam.sh](https://emote-mono.sanyam.sh). The page has a playground and a searchable list of every shortcode.
 
 To have an AI coding agent set it up, tell it: "Read https://github.com/SanyamPunia/emote-mono/blob/main/skills/emote-mono/SKILL.md and add Emote Mono to this project." You can also install the file as an agent skill with `npx skills add SanyamPunia/emote-mono`.
 

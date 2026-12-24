@@ -17,7 +17,7 @@ A font that draws emoji shortcodes as color icons through an OpenType `rlig` lig
 - `check.py` shapes every shortcode, the `ss20` off switch and a list of controls with HarfBuzz.
 - `licenses/` holds the OFL, CC BY 4.0 and MIT texts. The build copies them into `site/`. The root `LICENSE` is the OFL with the Geist and Emote Mono copyright lines, so GitHub detects the license.
 - `skills/emote-mono/SKILL.md` is the setup guide for AI agents. It must work on its own, so it repeats the README's setup snippets. Change the snippets in both files together.
-- `site/` is deployed to Vercel as a static site at https://emote-mono.vercel.app (project `emote-mono`). Deploy with `npx vercel@69.10.0 deploy --prod` from `site/`. The CLI writes `.vercel/`, which is gitignored.
+- `site/` is deployed to Vercel as a static site at https://emote-mono.sanyam.sh (project `emote-mono`, also https://emote-mono.vercel.app). The domain's CNAME lives in Namecheap DNS. Deploy with `npx vercel@69.10.0 deploy --prod` from `site/`. The CLI writes `.vercel/`, which is gitignored.
 - `video/` is a local launch film. It is gitignored and has its own `CLAUDE.md`.
 
 ## Conventions
