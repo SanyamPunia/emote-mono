@@ -1,0 +1,9 @@
+/* Emote Mono 1.0.0. Font: SIL Open Font License 1.1. Icons: Twemoji, CC BY 4.0.
+   Credit and license texts: https://github.com/SanyamPunia/emote-mono#license */
+@font-face {
+  font-family: "Emote Mono";
+  src: url("./EmoteMono.woff2") format("woff2"), url("./EmoteMono.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
