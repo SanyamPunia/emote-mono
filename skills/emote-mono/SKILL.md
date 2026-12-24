@@ -14,6 +14,7 @@ Emote Mono is a monospace font based on Geist Mono. It has one OpenType ligature
   - `EmoteMono.ttf`: desktop install and image renderers
   - `shortcodes.json`: an array of `{ code, emoji, description, category, gitmoji }`
 - Shortcode list: https://github.com/SanyamPunia/emote-mono/blob/main/SHORTCODES.md (304 shortcodes, lowercase only)
+- Live demo with a searchable list: https://emote-mono.vercel.app
 
 ## 1. Pick the setup that matches the project
 
