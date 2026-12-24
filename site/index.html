@@ -219,12 +219,14 @@ h1 span { color: var(--ink-3); }
 .glyph { position: relative; font-family: var(--mono); font-size: 104px; line-height: 1; white-space: nowrap; }
 @media (max-width: 600px) { .glyph { font-size: 60px; } }
 /* One column per monospace cell, so the guides show how wide the icon is. */
-.glyph .cells { position: absolute; inset: -10px 0; background-image: repeating-linear-gradient(to right, var(--stroke-strong) 0 1px, transparent 1px 1ch); border-right: 1px solid var(--stroke-strong); pointer-events: none; }
+.glyph .cells { position: absolute; inset: -14px 0; background-image: repeating-linear-gradient(to right, var(--stroke-strong) 0 1px, transparent 1px 1ch); border-right: 1px solid var(--stroke-strong); pointer-events: none; }
 .glyph .word { position: relative; }
 .glyph.text .word { font-feature-settings: "ss20" 1; }
 .pill { display: flex; flex-direction: column; align-items: center; font: 12px/1 var(--mono); color: var(--ink-3); white-space: nowrap; pointer-events: none; }
 .pill span { padding: 6px 10px; border-radius: 999px; background: var(--inset); box-shadow: 0 0 0 1px var(--stroke); font-feature-settings: "ss20" 1; }
-.pill i { width: 1px; height: 14px; border-left: 1px dashed var(--stroke-strong); }
+/* The cell guides run up to the pills, so the middle guide doubles as the pill's connector. */
+.pill.top { margin-bottom: 14px; }
+.pill.bottom { margin-top: 14px; }
 .pill.bottom { flex-direction: column-reverse; }
 .toggle { display: inline-flex; padding: 3px; border-radius: 999px; background: var(--surface); box-shadow: 0 0 0 1px var(--stroke); }
 .toggle button { height: 26px; padding: 0 12px; border: 0; border-radius: 999px; background: transparent; color: var(--ink-3); font: 500 13px var(--sans); cursor: pointer; transition: all 150ms; }
@@ -435,12 +437,12 @@ footer { margin-top: 128px; padding-top: 48px; border-top: 1px solid var(--strok
           </div>
         </div>
         <div class="stage">
-          <span class="pill top" aria-hidden="true"><span id="pill-top">1 glyph</span><i></i></span>
+          <span class="pill top" aria-hidden="true"><span id="pill-top">1 glyph</span></span>
           <div class="glyph" id="glyph">
             <span class="cells" aria-hidden="true"></span>
             <span class="word">:fire:</span>
           </div>
-          <span class="pill bottom" aria-hidden="true"><span id="pill-bottom">2 cells wide</span><i></i></span>
+          <span class="pill bottom" aria-hidden="true"><span id="pill-bottom">2 cells wide</span></span>
         </div>
       </div>
     </div>
