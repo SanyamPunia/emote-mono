@@ -248,7 +248,9 @@ textarea.field {
   display: block; width: 100%; margin: 0; padding: 20px;
   border: 0; border-radius: 0; background: var(--surface); color: var(--ink);
   font-family: var(--mono); font-size: 22px; line-height: 1.6;
-  min-height: 320px; resize: none; transition: all 200ms;
+  min-height: 320px; resize: none;
+  /* Only the focus styles animate. iOS Safari leaves the text after an icon faint when font-size animates. */
+  transition: box-shadow 200ms, background-color 200ms;
 }
 textarea.field::placeholder { font-size: 22px; color: var(--ink-faint); }
 @media (max-width: 600px) {
@@ -731,8 +733,8 @@ function setSize(px) {
   $('size-out').textContent = `${px}px`
 }
 $('size').addEventListener('input', e => setSize(e.target.value))
-// Phones start smaller, so the sample lines do not wrap.
-if (matchMedia('(max-width: 600px)').matches) { $('size').value = 16; setSize(16) }
+// Phones start at 16px from the stylesheet. Only the slider and its label follow, so the size never animates on load.
+if (matchMedia('(max-width: 600px)').matches) { $('size').value = 16; $('size-out').textContent = '16px' }
 async function copyButton(button, text) {
   try {
     await navigator.clipboard.writeText(text)
