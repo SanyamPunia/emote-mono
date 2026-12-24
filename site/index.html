@@ -810,11 +810,20 @@ try {
   const saved = localStorage.getItem('theme')
   if (saved) root.dataset.theme = saved
 } catch {}
+// iOS Safari keeps the old text color in a textarea that uses a color font until the page reloads.
+// Taking the textarea out of layout for one frame makes Safari paint its text again in the new color.
+function repaintPlayground() {
+  playground.style.display = 'none'
+  void playground.offsetHeight
+  playground.style.display = ''
+}
 $('theme').addEventListener('click', () => {
   const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
   root.dataset.theme = dark ? 'light' : 'dark'
   try { localStorage.setItem('theme', root.dataset.theme) } catch {}
+  repaintPlayground()
 })
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', repaintPlayground)
 </script>
 </body>
 </html>
