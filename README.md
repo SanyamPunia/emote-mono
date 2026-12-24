@@ -1,56 +1,147 @@
 # Emote Mono
 
-A monospace font that draws emoji shortcodes like `:fire:` as color icons. The text stays plain, so copy and paste still gives the shortcode. No JavaScript or extra markup.
+A monospace font that uses OpenType ligatures to draw emoji shortcodes like `:fire:` as color icons, without JavaScript. The text stays plain, so copy, search and screen readers still get `:fire:`.
 
-Type `Deploy done :rocket:` and the font draws a rocket after the closing colon. Copy the line and you get `Deploy done :rocket:` again.
+Try it at [sanyampunia.github.io/emote-mono](https://sanyampunia.github.io/emote-mono/). The page has a playground and a searchable list of every shortcode.
 
-## Install
+To have an AI coding agent set it up, tell it: "Read https://github.com/SanyamPunia/emote-mono/blob/main/skills/emote-mono/SKILL.md and add Emote Mono to this project." You can also install the file as an agent skill with `npx skills add SanyamPunia/emote-mono`.
 
-**On your computer**, run `make build`, open `site/EmoteMono.ttf` and choose **Install**. Select Emote Mono in your terminal or editor.
+## Quick start
 
-**On the web**, put `EmoteMono.woff2` next to your stylesheet.
+### Any HTML page (CDN)
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/SanyamPunia/emote-mono@v1.0.0/site/emote-mono.css">
+
+<style>
+  pre, code, textarea { font-family: "Emote Mono", ui-monospace, monospace; }
+</style>
+```
+
+The stylesheet holds one `@font-face` rule for the family name `"Emote Mono"`. Use that name wherever you want icons.
+
+### npm
+
+```sh
+npm install emote-mono
+```
+
+| Import | File |
+| --- | --- |
+| `emote-mono/css` | The `@font-face` stylesheet. Bundlers copy and hash the font files it points to. |
+| `emote-mono/woff2` | `EmoteMono.woff2`, 119 KB |
+| `emote-mono/ttf` | `EmoteMono.ttf`, for desktop install and image renderers |
+| `emote-mono/shortcodes.json` | Every shortcode with its emoji, description and category |
+
+### Vite with Tailwind CSS v4
 
 ```css
-@font-face {
-  font-family: "Emote Mono";
-  src: url("./EmoteMono.woff2") format("woff2");
-}
+/* src/index.css */
+@import "tailwindcss";
+@import "emote-mono/css";
 
-pre, code, textarea {
-  font-family: "Emote Mono", monospace;
-  font-kerning: none;
+@theme {
+  --font-mono: "Emote Mono", ui-monospace, monospace;
 }
 ```
 
+Every `font-mono` element now draws icons. To keep your current mono font, add `--font-emote: "Emote Mono", ui-monospace, monospace;` instead and use `font-emote`.
+
+### Next.js (App Router)
+
+```tsx
+// app/layout.tsx
+import localFont from "next/font/local";
+
+const emoteMono = localFont({
+  src: "../node_modules/emote-mono/site/EmoteMono.woff2",
+  variable: "--font-emote-mono",
+  display: "swap",
+  // The default fallback is Arial scaled to match. That draws large proportional text with raw shortcodes while the font loads.
+  adjustFontFallback: false,
+  fallback: ["ui-monospace", "monospace"],
+});
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en" className={emoteMono.variable}>
+      <body>{children}</body>
+    </html>
+  );
+}
+```
+
+```css
+/* app/globals.css */
+@theme inline {
+  --font-mono: var(--font-emote-mono);
+}
+```
+
+`src` is relative to `layout.tsx`. Change the number of `../` if the file is deeper.
+
+### Desktop
+
+Download `EmoteMono.ttf` from the [latest release](https://github.com/SanyamPunia/emote-mono/releases/latest), open it and choose **Install**.
+
+## Shortcodes
+
+There are 304 shortcodes for 290 emoji: every [gitmoji](https://gitmoji.dev), the gemoji "Smileys & Emotion" category, hand gestures, status symbols, and four short aliases (`:check:`, `:cross:`, `:wip:` and `:info:`). The full list is in [SHORTCODES.md](SHORTCODES.md), and the same data is in [`site/shortcodes.json`](site/shortcodes.json).
+
+Shortcodes match in lowercase only. A shortcode that is not in the list stays as text.
+
 ## How it works
 
-The font has one OpenType ligature per shortcode. The ligature replaces the characters `: f i r e :` with one color glyph. The rule is in the required ligatures feature (`rlig`), so apps rarely turn it off.
+Each shortcode is one ligature in the required ligatures feature (`rlig`). The ligature replaces the characters `: f i r e :` with one COLRv0 color glyph that is two cells wide. Browsers keep `rlig` on with `letter-spacing` and when other ligatures are off. The stylistic set `ss20` is the off switch.
 
-- **Width.** Each icon takes two cells, like an emoji in a terminal. The line gets shorter when the icon appears, so text after a shortcode moves left.
-- **Color.** Each icon is a COLRv0 color glyph with layers from a Twemoji SVG. Apps without color font support draw the icon in one color.
-- **Text.** The font changes only what you see. Screen readers, search and copy use the shortcode text.
-- **Controls.** Partial or uppercase shortcodes (`:fire`, `:FIRE:`) and colons in times or code (`12:30:45`, `std::map`) stay as text.
+When you type a shortcode, the icon appears on the closing colon. The line then gets shorter by the shortcode length minus two cells, so text after it moves left.
 
-v1 has 304 shortcodes for 290 emoji. They include all gitmoji, the gemoji "Smileys & Emotion" category, hand gestures, status symbols, and four short aliases: `:check:`, `:cross:`, `:wip:` and `:info:`.
+## Known limits
 
-## Build
+- **Uppercase.** `text-transform: uppercase` and the Tailwind `uppercase` class turn `:fire:` into `:FIRE:`, which stays as text.
+- **Markup inside a shortcode.** `:<b>fire</b>:` stays as text, because the font only sees one style run at a time. A split that changes only the color, as syntax highlighters do, still draws the icon.
+- **Turning icons off.** Set `font-feature-settings: "ss20" 1` to show the shortcode text. It works in Chromium, Firefox and WebKit. `"rlig" 0` does not work in WebKit, and `font-variant-ligatures: none` and `"liga" 0` do not work anywhere.
+- **Caret.** In an editable field, the arrow keys move through the hidden characters of an icon one at a time. Typing in the middle of an icon breaks its shortcode.
+- **Fixed colors.** Icons keep their Twemoji colors on every background. Icons made only of black, such as `:black_heart:` and `:heavy_check_mark:`, draw in the text color instead.
+- **One weight.** There is only a Regular. Bold and italic text uses synthetic styles from the browser.
+- **Open Graph images.** Satori, which `next/og` uses, does not apply ligatures, so OG images show the raw shortcodes. Replace each shortcode with its emoji from `shortcodes.json`, and pass `emoji: "twemoji"` to `ImageResponse`.
+- **Font loading.** Until the font loads, the fallback font shows the raw shortcodes. When the font arrives, each line gets shorter.
 
-You need Python 3.12 and uv.
+## Support
+
+| Where | Result |
+| --- | --- |
+| Chromium (Chrome, Edge, Arc) | Tested. Color icons, in dev and production builds of Vite and Next.js. |
+| Firefox 144 | Tested. Color icons. |
+| WebKit 26 (the Safari engine) | Tested. Color icons. |
+| `next/og` (Satori) | Tested. No ligatures, see Known limits. |
+| Terminals and code editors | Not tested. |
+| Screen readers | Not tested. The text is plain, so they read the shortcode. |
+
+## License
+
+The font is licensed under the [SIL Open Font License 1.1](LICENSE). You can use it in any project, including commercial ones, and you can embed it in websites and apps.
+
+The icons come from Twemoji under [CC BY 4.0](licenses/LICENSE-twemoji.txt). When you ship the font, credit Twemoji where you credit other assets, for example in your site footer or about page:
+
+> Emoji icons from Twemoji by Twitter, Inc. and contributors, licensed under CC BY 4.0.
+
+If you redistribute the font files, include the [`licenses/`](licenses) folder.
+
+## Build from source
+
+You need Python 3.12 and uv. The built fonts are committed in `site/`, so you only need this to change the font.
 
 ```sh
 make setup   # create .venv and install the requirements
 make check   # build the font, then shape every shortcode with HarfBuzz
-make serve   # build, then serve the test page at localhost:8765 (change it with PORT=9000)
+make serve   # build, then serve the test page at localhost:8765 (PORT=9000 changes it)
 ```
 
-`make fetch` downloads the shortcode lists and Twemoji SVGs again. The fetched files are in `source/`, so the build does not need the network.
-
-To add a shortcode, change the selection rules in `fetch.py`, then run `make fetch check`.
+`make fetch` downloads the shortcode lists and the Twemoji SVGs again. The fetched files are in `source/`, so the build needs no network. To add a shortcode, change the selection rules in `fetch.py`, then run `make fetch check`.
 
 ## Credits
 
-- Glyphs from [Geist Mono](https://github.com/vercel/geist-font) by Vercel and basement.studio, licensed under the [SIL Open Font License 1.1](licenses/OFL.txt). Emote Mono is a modified version under the same license.
-- Icons from [Twemoji](https://github.com/jdecked/twemoji) by Twitter, Inc. and contributors, licensed under [CC BY 4.0](licenses/LICENSE-twemoji.txt). The SVGs are converted to COLRv0 color glyphs and scaled.
+- Glyphs from [Geist Mono](https://github.com/vercel/geist-font) by Vercel and basement.studio, [SIL Open Font License 1.1](licenses/OFL.txt). Emote Mono is a modified version under the same license.
+- Icons from [Twemoji](https://github.com/jdecked/twemoji) by Twitter, Inc. and contributors, [CC BY 4.0](licenses/LICENSE-twemoji.txt). The SVGs are converted to COLRv0 color glyphs and scaled.
 - Shortcodes from [gemoji](https://github.com/github/gemoji) by GitHub, Inc., [MIT](licenses/LICENSE-gemoji.txt), and [gitmoji](https://github.com/carloscuesta/gitmoji) by Carlos Cuesta, [MIT](licenses/LICENSE-gitmoji.txt).
-
-Keep the files in `licenses/` with any copy of the font.
