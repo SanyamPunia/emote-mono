@@ -8,7 +8,16 @@ To have an AI coding agent set it up, tell it: "Read https://github.com/SanyamPu
 
 ## Quick start
 
-### Any HTML page (CDN)
+All files are on the jsDelivr CDN, pinned to the release: `https://cdn.jsdelivr.net/gh/SanyamPunia/emote-mono@v1.0.0/site/`
+
+| File | Use |
+| --- | --- |
+| `emote-mono.css` | One `@font-face` rule for the family `"Emote Mono"` |
+| `EmoteMono.woff2` | The web font, 119 KB |
+| `EmoteMono.ttf` | Desktop install and image renderers |
+| `shortcodes.json` | Every shortcode with its emoji, description and category |
+
+### Any HTML page
 
 ```html
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/SanyamPunia/emote-mono@v1.0.0/site/emote-mono.css">
@@ -18,27 +27,21 @@ To have an AI coding agent set it up, tell it: "Read https://github.com/SanyamPu
 </style>
 ```
 
-The stylesheet holds one `@font-face` rule for the family name `"Emote Mono"`. Use that name wherever you want icons.
-
-### npm
-
-```sh
-npm install emote-mono
-```
-
-| Import | File |
-| --- | --- |
-| `emote-mono/css` | The `@font-face` stylesheet. Bundlers copy and hash the font files it points to. |
-| `emote-mono/woff2` | `EmoteMono.woff2`, 119 KB |
-| `emote-mono/ttf` | `EmoteMono.ttf`, for desktop install and image renderers |
-| `emote-mono/shortcodes.json` | Every shortcode with its emoji, description and category |
+To self-host, download `emote-mono.css`, `EmoteMono.woff2` and `EmoteMono.ttf` into one folder and link your copy of the stylesheet.
 
 ### Vite with Tailwind CSS v4
+
+Add the stylesheet to `index.html`:
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/SanyamPunia/emote-mono@v1.0.0/site/emote-mono.css">
+```
+
+Then map the family in your CSS:
 
 ```css
 /* src/index.css */
 @import "tailwindcss";
-@import "emote-mono/css";
 
 @theme {
   --font-mono: "Emote Mono", ui-monospace, monospace;
@@ -49,12 +52,19 @@ Every `font-mono` element now draws icons. To keep your current mono font, add `
 
 ### Next.js (App Router)
 
+Download the font into the app:
+
+```sh
+mkdir -p app/fonts
+curl -L -o app/fonts/EmoteMono.woff2 https://cdn.jsdelivr.net/gh/SanyamPunia/emote-mono@v1.0.0/site/EmoteMono.woff2
+```
+
 ```tsx
 // app/layout.tsx
 import localFont from "next/font/local";
 
 const emoteMono = localFont({
-  src: "../node_modules/emote-mono/site/EmoteMono.woff2",
+  src: "./fonts/EmoteMono.woff2",
   variable: "--font-emote-mono",
   display: "swap",
   // The default fallback is Arial scaled to match. That draws large proportional text with raw shortcodes while the font loads.
@@ -78,15 +88,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 }
 ```
 
-`src` is relative to `layout.tsx`. Change the number of `../` if the file is deeper.
-
 ### Desktop
 
 Download `EmoteMono.ttf` from the [latest release](https://github.com/SanyamPunia/emote-mono/releases/latest), open it and choose **Install**.
 
 ## Shortcodes
 
-There are 304 shortcodes for 290 emoji: every [gitmoji](https://gitmoji.dev), the gemoji "Smileys & Emotion" category, hand gestures, status symbols, and four short aliases (`:check:`, `:cross:`, `:wip:` and `:info:`). The full list is in [SHORTCODES.md](SHORTCODES.md), and the same data is in [`site/shortcodes.json`](site/shortcodes.json).
+There are 304 shortcodes for 290 emoji: every [gitmoji](https://gitmoji.dev), the gemoji "Smileys & Emotion" category, hand gestures, status symbols, and four short aliases (`:check:`, `:cross:`, `:wip:` and `:info:`). The full list is in [SHORTCODES.md](SHORTCODES.md), and the same data is at `https://cdn.jsdelivr.net/gh/SanyamPunia/emote-mono@v1.0.0/site/shortcodes.json`.
 
 Shortcodes match in lowercase only. A shortcode that is not in the list stays as text.
 
@@ -104,7 +112,7 @@ When you type a shortcode, the icon appears on the closing colon. The line then 
 - **Caret.** In an editable field, the arrow keys move through the hidden characters of an icon one at a time. Typing in the middle of an icon breaks its shortcode.
 - **Fixed colors.** Icons keep their Twemoji colors on every background. Icons made only of black, such as `:black_heart:` and `:heavy_check_mark:`, draw in the text color instead.
 - **One weight.** There is only a Regular. Bold and italic text uses synthetic styles from the browser.
-- **Open Graph images.** Satori, which `next/og` uses, does not apply ligatures, so OG images show the raw shortcodes. Replace each shortcode with its emoji from `shortcodes.json`, and pass `emoji: "twemoji"` to `ImageResponse`.
+- **Open Graph images.** Satori, which `next/og` uses, does not apply ligatures, so OG images show the raw shortcodes. Replace each shortcode with its emoji from `shortcodes.json`, and pass `emoji: "twemoji"` to `ImageResponse`. `SKILL.md` has the code.
 - **Font loading.** Until the font loads, the fallback font shows the raw shortcodes. When the font arrives, each line gets shorter.
 
 ## Support

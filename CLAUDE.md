@@ -13,11 +13,10 @@ A font that draws emoji shortcodes as color icons through an OpenType `rlig` lig
 - `fetch.py` selects the emoji and downloads the gemoji list, the gitmoji list and one Twemoji SVG per emoji. It writes `source/shortcodes.json` and `source/svg/`.
 - `source/` holds every build input, committed so the build needs no network. `GeistMono-Regular.ttf` is the base font, v1.10.0.
 - `build.py` reads `source/` and writes `site/EmoteMono.ttf`, `site/EmoteMono.woff2`, `site/shortcodes.json`, `site/licenses/` and `SHORTCODES.md`. These outputs are committed, so `site/` deploys as a static folder with no build step. Commit them with the change that produced them.
-- `site/emote-mono.css` is the `@font-face` stylesheet that the CDN and the npm package serve. It is written by hand.
+- `site/emote-mono.css` is the `@font-face` stylesheet that the CDN serves. It is written by hand.
 - `check.py` shapes every shortcode, the `ss20` off switch and a list of controls with HarfBuzz.
-- `licenses/` holds the OFL, CC BY 4.0 and MIT texts. The build copies them into `site/`. The root `LICENSE` is the OFL with the Geist and Emote Mono copyright lines, so GitHub and npm detect the license.
+- `licenses/` holds the OFL, CC BY 4.0 and MIT texts. The build copies them into `site/`. The root `LICENSE` is the OFL with the Geist and Emote Mono copyright lines, so GitHub detects the license.
 - `skills/emote-mono/SKILL.md` is the setup guide for AI agents. It must work on its own, so it repeats the README's setup snippets. Change the snippets in both files together.
-- `package.json` publishes the font, the stylesheet, the shortcode list, the licenses and the skill to npm as `emote-mono`.
 - `video/` is a local launch film. It is gitignored and has its own `CLAUDE.md`.
 
 ## Conventions
@@ -33,7 +32,7 @@ A font that draws emoji shortcodes as color icons through an OpenType `rlig` lig
 
 ## Releases
 
-A release changes the version in five places, then tags it: `VERSION` in `build.py`, `version` in `package.json`, the header of `site/emote-mono.css`, and the `@v1.0.0` CDN URLs in `README.md`, `skills/emote-mono/SKILL.md` and `site/index.html`. Run `make check`, commit, tag `vX.Y.Z`, publish a GitHub release with the woff2, the TTF and `licenses/`, then `npm publish`.
+There is no package. The font is distributed as files through GitHub releases and the jsDelivr CDN. A release changes the version in `build.py` (`VERSION`), the header of `site/emote-mono.css`, and the `@v1.0.0` CDN URLs in `README.md`, `skills/emote-mono/SKILL.md` and `site/index.html`. Run `make check`, commit, tag `vX.Y.Z`, and publish a GitHub release with the woff2, the TTF, the stylesheet and `licenses/`.
 
 ## Logo
 
