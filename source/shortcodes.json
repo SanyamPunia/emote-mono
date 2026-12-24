@@ -1,0 +1,2916 @@
+[
+ {
+  "emoji": "😀",
+  "description": "grinning face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "grinning"
+  ],
+  "gitmoji": false,
+  "svg": "1f600.svg"
+ },
+ {
+  "emoji": "😃",
+  "description": "grinning face with big eyes",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "smiley"
+  ],
+  "gitmoji": false,
+  "svg": "1f603.svg"
+ },
+ {
+  "emoji": "😄",
+  "description": "grinning face with smiling eyes",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "smile"
+  ],
+  "gitmoji": false,
+  "svg": "1f604.svg"
+ },
+ {
+  "emoji": "😁",
+  "description": "beaming face with smiling eyes",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "grin"
+  ],
+  "gitmoji": false,
+  "svg": "1f601.svg"
+ },
+ {
+  "emoji": "😆",
+  "description": "grinning squinting face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "laughing",
+   "satisfied"
+  ],
+  "gitmoji": false,
+  "svg": "1f606.svg"
+ },
+ {
+  "emoji": "😅",
+  "description": "grinning face with sweat",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "sweat_smile"
+  ],
+  "gitmoji": false,
+  "svg": "1f605.svg"
+ },
+ {
+  "emoji": "🤣",
+  "description": "rolling on the floor laughing",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "rofl"
+  ],
+  "gitmoji": false,
+  "svg": "1f923.svg"
+ },
+ {
+  "emoji": "😂",
+  "description": "face with tears of joy",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "joy"
+  ],
+  "gitmoji": false,
+  "svg": "1f602.svg"
+ },
+ {
+  "emoji": "🙂",
+  "description": "slightly smiling face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "slightly_smiling_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f642.svg"
+ },
+ {
+  "emoji": "🙃",
+  "description": "upside-down face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "upside_down_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f643.svg"
+ },
+ {
+  "emoji": "🫠",
+  "description": "melting face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "melting_face"
+  ],
+  "gitmoji": false,
+  "svg": "1fae0.svg"
+ },
+ {
+  "emoji": "😉",
+  "description": "winking face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "wink"
+  ],
+  "gitmoji": false,
+  "svg": "1f609.svg"
+ },
+ {
+  "emoji": "😊",
+  "description": "smiling face with smiling eyes",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "blush"
+  ],
+  "gitmoji": false,
+  "svg": "1f60a.svg"
+ },
+ {
+  "emoji": "😇",
+  "description": "smiling face with halo",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "innocent"
+  ],
+  "gitmoji": false,
+  "svg": "1f607.svg"
+ },
+ {
+  "emoji": "🥰",
+  "description": "smiling face with hearts",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "smiling_face_with_three_hearts"
+  ],
+  "gitmoji": false,
+  "svg": "1f970.svg"
+ },
+ {
+  "emoji": "😍",
+  "description": "smiling face with heart-eyes",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "heart_eyes"
+  ],
+  "gitmoji": false,
+  "svg": "1f60d.svg"
+ },
+ {
+  "emoji": "🤩",
+  "description": "star-struck",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "star_struck"
+  ],
+  "gitmoji": false,
+  "svg": "1f929.svg"
+ },
+ {
+  "emoji": "😘",
+  "description": "face blowing a kiss",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "kissing_heart"
+  ],
+  "gitmoji": false,
+  "svg": "1f618.svg"
+ },
+ {
+  "emoji": "😗",
+  "description": "kissing face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "kissing"
+  ],
+  "gitmoji": false,
+  "svg": "1f617.svg"
+ },
+ {
+  "emoji": "☺️",
+  "description": "smiling face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "relaxed"
+  ],
+  "gitmoji": false,
+  "svg": "263a.svg"
+ },
+ {
+  "emoji": "😚",
+  "description": "kissing face with closed eyes",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "kissing_closed_eyes"
+  ],
+  "gitmoji": false,
+  "svg": "1f61a.svg"
+ },
+ {
+  "emoji": "😙",
+  "description": "kissing face with smiling eyes",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "kissing_smiling_eyes"
+  ],
+  "gitmoji": false,
+  "svg": "1f619.svg"
+ },
+ {
+  "emoji": "🥲",
+  "description": "smiling face with tear",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "smiling_face_with_tear"
+  ],
+  "gitmoji": false,
+  "svg": "1f972.svg"
+ },
+ {
+  "emoji": "😋",
+  "description": "face savoring food",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "yum"
+  ],
+  "gitmoji": false,
+  "svg": "1f60b.svg"
+ },
+ {
+  "emoji": "😛",
+  "description": "face with tongue",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "stuck_out_tongue"
+  ],
+  "gitmoji": false,
+  "svg": "1f61b.svg"
+ },
+ {
+  "emoji": "😜",
+  "description": "winking face with tongue",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "stuck_out_tongue_winking_eye"
+  ],
+  "gitmoji": false,
+  "svg": "1f61c.svg"
+ },
+ {
+  "emoji": "🤪",
+  "description": "zany face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "zany_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f92a.svg"
+ },
+ {
+  "emoji": "😝",
+  "description": "squinting face with tongue",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "stuck_out_tongue_closed_eyes"
+  ],
+  "gitmoji": false,
+  "svg": "1f61d.svg"
+ },
+ {
+  "emoji": "🤑",
+  "description": "money-mouth face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "money_mouth_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f911.svg"
+ },
+ {
+  "emoji": "🤗",
+  "description": "smiling face with open hands",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "hugs"
+  ],
+  "gitmoji": false,
+  "svg": "1f917.svg"
+ },
+ {
+  "emoji": "🤭",
+  "description": "face with hand over mouth",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "hand_over_mouth"
+  ],
+  "gitmoji": false,
+  "svg": "1f92d.svg"
+ },
+ {
+  "emoji": "🫢",
+  "description": "face with open eyes and hand over mouth",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "face_with_open_eyes_and_hand_over_mouth"
+  ],
+  "gitmoji": false,
+  "svg": "1fae2.svg"
+ },
+ {
+  "emoji": "🫣",
+  "description": "face with peeking eye",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "face_with_peeking_eye"
+  ],
+  "gitmoji": false,
+  "svg": "1fae3.svg"
+ },
+ {
+  "emoji": "🤫",
+  "description": "shushing face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "shushing_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f92b.svg"
+ },
+ {
+  "emoji": "🤔",
+  "description": "thinking face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "thinking"
+  ],
+  "gitmoji": false,
+  "svg": "1f914.svg"
+ },
+ {
+  "emoji": "🫡",
+  "description": "saluting face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "saluting_face"
+  ],
+  "gitmoji": false,
+  "svg": "1fae1.svg"
+ },
+ {
+  "emoji": "🤐",
+  "description": "zipper-mouth face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "zipper_mouth_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f910.svg"
+ },
+ {
+  "emoji": "🤨",
+  "description": "face with raised eyebrow",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "raised_eyebrow"
+  ],
+  "gitmoji": false,
+  "svg": "1f928.svg"
+ },
+ {
+  "emoji": "😐",
+  "description": "neutral face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "neutral_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f610.svg"
+ },
+ {
+  "emoji": "😑",
+  "description": "expressionless face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "expressionless"
+  ],
+  "gitmoji": false,
+  "svg": "1f611.svg"
+ },
+ {
+  "emoji": "😶",
+  "description": "face without mouth",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "no_mouth"
+  ],
+  "gitmoji": false,
+  "svg": "1f636.svg"
+ },
+ {
+  "emoji": "🫥",
+  "description": "dotted line face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "dotted_line_face"
+  ],
+  "gitmoji": false,
+  "svg": "1fae5.svg"
+ },
+ {
+  "emoji": "😶‍🌫️",
+  "description": "face in clouds",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "face_in_clouds"
+  ],
+  "gitmoji": false,
+  "svg": "1f636-200d-1f32b-fe0f.svg"
+ },
+ {
+  "emoji": "😏",
+  "description": "smirking face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "smirk"
+  ],
+  "gitmoji": false,
+  "svg": "1f60f.svg"
+ },
+ {
+  "emoji": "😒",
+  "description": "unamused face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "unamused"
+  ],
+  "gitmoji": false,
+  "svg": "1f612.svg"
+ },
+ {
+  "emoji": "🙄",
+  "description": "face with rolling eyes",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "roll_eyes"
+  ],
+  "gitmoji": false,
+  "svg": "1f644.svg"
+ },
+ {
+  "emoji": "😬",
+  "description": "grimacing face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "grimacing"
+  ],
+  "gitmoji": false,
+  "svg": "1f62c.svg"
+ },
+ {
+  "emoji": "😮‍💨",
+  "description": "face exhaling",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "face_exhaling"
+  ],
+  "gitmoji": false,
+  "svg": "1f62e-200d-1f4a8.svg"
+ },
+ {
+  "emoji": "🤥",
+  "description": "lying face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "lying_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f925.svg"
+ },
+ {
+  "emoji": "🫨",
+  "description": "shaking face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "shaking_face"
+  ],
+  "gitmoji": false,
+  "svg": "1fae8.svg"
+ },
+ {
+  "emoji": "😌",
+  "description": "relieved face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "relieved"
+  ],
+  "gitmoji": false,
+  "svg": "1f60c.svg"
+ },
+ {
+  "emoji": "😔",
+  "description": "pensive face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "pensive"
+  ],
+  "gitmoji": false,
+  "svg": "1f614.svg"
+ },
+ {
+  "emoji": "😪",
+  "description": "sleepy face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "sleepy"
+  ],
+  "gitmoji": false,
+  "svg": "1f62a.svg"
+ },
+ {
+  "emoji": "🤤",
+  "description": "drooling face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "drooling_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f924.svg"
+ },
+ {
+  "emoji": "😴",
+  "description": "sleeping face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "sleeping"
+  ],
+  "gitmoji": false,
+  "svg": "1f634.svg"
+ },
+ {
+  "emoji": "😷",
+  "description": "face with medical mask",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "mask"
+  ],
+  "gitmoji": false,
+  "svg": "1f637.svg"
+ },
+ {
+  "emoji": "🤒",
+  "description": "face with thermometer",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "face_with_thermometer"
+  ],
+  "gitmoji": false,
+  "svg": "1f912.svg"
+ },
+ {
+  "emoji": "🤕",
+  "description": "face with head-bandage",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "face_with_head_bandage"
+  ],
+  "gitmoji": false,
+  "svg": "1f915.svg"
+ },
+ {
+  "emoji": "🤢",
+  "description": "nauseated face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "nauseated_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f922.svg"
+ },
+ {
+  "emoji": "🤮",
+  "description": "face vomiting",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "vomiting_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f92e.svg"
+ },
+ {
+  "emoji": "🤧",
+  "description": "sneezing face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "sneezing_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f927.svg"
+ },
+ {
+  "emoji": "🥵",
+  "description": "hot face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "hot_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f975.svg"
+ },
+ {
+  "emoji": "🥶",
+  "description": "cold face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "cold_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f976.svg"
+ },
+ {
+  "emoji": "🥴",
+  "description": "woozy face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "woozy_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f974.svg"
+ },
+ {
+  "emoji": "😵",
+  "description": "face with crossed-out eyes",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "dizzy_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f635.svg"
+ },
+ {
+  "emoji": "😵‍💫",
+  "description": "face with spiral eyes",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "face_with_spiral_eyes"
+  ],
+  "gitmoji": false,
+  "svg": "1f635-200d-1f4ab.svg"
+ },
+ {
+  "emoji": "🤯",
+  "description": "exploding head",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "exploding_head"
+  ],
+  "gitmoji": false,
+  "svg": "1f92f.svg"
+ },
+ {
+  "emoji": "🤠",
+  "description": "cowboy hat face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "cowboy_hat_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f920.svg"
+ },
+ {
+  "emoji": "🥳",
+  "description": "partying face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "partying_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f973.svg"
+ },
+ {
+  "emoji": "🥸",
+  "description": "disguised face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "disguised_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f978.svg"
+ },
+ {
+  "emoji": "😎",
+  "description": "smiling face with sunglasses",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "sunglasses"
+  ],
+  "gitmoji": false,
+  "svg": "1f60e.svg"
+ },
+ {
+  "emoji": "🤓",
+  "description": "nerd face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "nerd_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f913.svg"
+ },
+ {
+  "emoji": "🧐",
+  "description": "face with monocle",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "monocle_face"
+  ],
+  "gitmoji": true,
+  "svg": "1f9d0.svg"
+ },
+ {
+  "emoji": "😕",
+  "description": "confused face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "confused"
+  ],
+  "gitmoji": false,
+  "svg": "1f615.svg"
+ },
+ {
+  "emoji": "🫤",
+  "description": "face with diagonal mouth",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "face_with_diagonal_mouth"
+  ],
+  "gitmoji": false,
+  "svg": "1fae4.svg"
+ },
+ {
+  "emoji": "😟",
+  "description": "worried face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "worried"
+  ],
+  "gitmoji": false,
+  "svg": "1f61f.svg"
+ },
+ {
+  "emoji": "🙁",
+  "description": "slightly frowning face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "slightly_frowning_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f641.svg"
+ },
+ {
+  "emoji": "☹️",
+  "description": "frowning face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "frowning_face"
+  ],
+  "gitmoji": false,
+  "svg": "2639.svg"
+ },
+ {
+  "emoji": "😮",
+  "description": "face with open mouth",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "open_mouth"
+  ],
+  "gitmoji": false,
+  "svg": "1f62e.svg"
+ },
+ {
+  "emoji": "😯",
+  "description": "hushed face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "hushed"
+  ],
+  "gitmoji": false,
+  "svg": "1f62f.svg"
+ },
+ {
+  "emoji": "😲",
+  "description": "astonished face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "astonished"
+  ],
+  "gitmoji": false,
+  "svg": "1f632.svg"
+ },
+ {
+  "emoji": "😳",
+  "description": "flushed face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "flushed"
+  ],
+  "gitmoji": false,
+  "svg": "1f633.svg"
+ },
+ {
+  "emoji": "🥺",
+  "description": "pleading face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "pleading_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f97a.svg"
+ },
+ {
+  "emoji": "🥹",
+  "description": "face holding back tears",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "face_holding_back_tears"
+  ],
+  "gitmoji": false,
+  "svg": "1f979.svg"
+ },
+ {
+  "emoji": "😦",
+  "description": "frowning face with open mouth",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "frowning"
+  ],
+  "gitmoji": false,
+  "svg": "1f626.svg"
+ },
+ {
+  "emoji": "😧",
+  "description": "anguished face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "anguished"
+  ],
+  "gitmoji": false,
+  "svg": "1f627.svg"
+ },
+ {
+  "emoji": "😨",
+  "description": "fearful face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "fearful"
+  ],
+  "gitmoji": false,
+  "svg": "1f628.svg"
+ },
+ {
+  "emoji": "😰",
+  "description": "anxious face with sweat",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "cold_sweat"
+  ],
+  "gitmoji": false,
+  "svg": "1f630.svg"
+ },
+ {
+  "emoji": "😥",
+  "description": "sad but relieved face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "disappointed_relieved"
+  ],
+  "gitmoji": false,
+  "svg": "1f625.svg"
+ },
+ {
+  "emoji": "😢",
+  "description": "crying face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "cry"
+  ],
+  "gitmoji": false,
+  "svg": "1f622.svg"
+ },
+ {
+  "emoji": "😭",
+  "description": "loudly crying face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "sob"
+  ],
+  "gitmoji": false,
+  "svg": "1f62d.svg"
+ },
+ {
+  "emoji": "😱",
+  "description": "face screaming in fear",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "scream"
+  ],
+  "gitmoji": false,
+  "svg": "1f631.svg"
+ },
+ {
+  "emoji": "😖",
+  "description": "confounded face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "confounded"
+  ],
+  "gitmoji": false,
+  "svg": "1f616.svg"
+ },
+ {
+  "emoji": "😣",
+  "description": "persevering face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "persevere"
+  ],
+  "gitmoji": false,
+  "svg": "1f623.svg"
+ },
+ {
+  "emoji": "😞",
+  "description": "disappointed face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "disappointed"
+  ],
+  "gitmoji": false,
+  "svg": "1f61e.svg"
+ },
+ {
+  "emoji": "😓",
+  "description": "downcast face with sweat",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "sweat"
+  ],
+  "gitmoji": false,
+  "svg": "1f613.svg"
+ },
+ {
+  "emoji": "😩",
+  "description": "weary face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "weary"
+  ],
+  "gitmoji": false,
+  "svg": "1f629.svg"
+ },
+ {
+  "emoji": "😫",
+  "description": "tired face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "tired_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f62b.svg"
+ },
+ {
+  "emoji": "🥱",
+  "description": "yawning face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "yawning_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f971.svg"
+ },
+ {
+  "emoji": "😤",
+  "description": "face with steam from nose",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "triumph"
+  ],
+  "gitmoji": false,
+  "svg": "1f624.svg"
+ },
+ {
+  "emoji": "😡",
+  "description": "enraged face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "rage",
+   "pout"
+  ],
+  "gitmoji": false,
+  "svg": "1f621.svg"
+ },
+ {
+  "emoji": "😠",
+  "description": "angry face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "angry"
+  ],
+  "gitmoji": false,
+  "svg": "1f620.svg"
+ },
+ {
+  "emoji": "🤬",
+  "description": "face with symbols on mouth",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "cursing_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f92c.svg"
+ },
+ {
+  "emoji": "😈",
+  "description": "smiling face with horns",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "smiling_imp"
+  ],
+  "gitmoji": false,
+  "svg": "1f608.svg"
+ },
+ {
+  "emoji": "👿",
+  "description": "angry face with horns",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "imp"
+  ],
+  "gitmoji": false,
+  "svg": "1f47f.svg"
+ },
+ {
+  "emoji": "💀",
+  "description": "skull",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "skull"
+  ],
+  "gitmoji": false,
+  "svg": "1f480.svg"
+ },
+ {
+  "emoji": "☠️",
+  "description": "skull and crossbones",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "skull_and_crossbones"
+  ],
+  "gitmoji": false,
+  "svg": "2620.svg"
+ },
+ {
+  "emoji": "💩",
+  "description": "pile of poo",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "hankey",
+   "poop",
+   "shit"
+  ],
+  "gitmoji": true,
+  "svg": "1f4a9.svg"
+ },
+ {
+  "emoji": "🤡",
+  "description": "clown face",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "clown_face"
+  ],
+  "gitmoji": true,
+  "svg": "1f921.svg"
+ },
+ {
+  "emoji": "👹",
+  "description": "ogre",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "japanese_ogre"
+  ],
+  "gitmoji": false,
+  "svg": "1f479.svg"
+ },
+ {
+  "emoji": "👺",
+  "description": "goblin",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "japanese_goblin"
+  ],
+  "gitmoji": false,
+  "svg": "1f47a.svg"
+ },
+ {
+  "emoji": "👻",
+  "description": "ghost",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "ghost"
+  ],
+  "gitmoji": false,
+  "svg": "1f47b.svg"
+ },
+ {
+  "emoji": "👽",
+  "description": "alien",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "alien"
+  ],
+  "gitmoji": true,
+  "svg": "1f47d.svg"
+ },
+ {
+  "emoji": "👾",
+  "description": "alien monster",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "space_invader"
+  ],
+  "gitmoji": false,
+  "svg": "1f47e.svg"
+ },
+ {
+  "emoji": "🤖",
+  "description": "robot",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "robot"
+  ],
+  "gitmoji": false,
+  "svg": "1f916.svg"
+ },
+ {
+  "emoji": "😺",
+  "description": "grinning cat",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "smiley_cat"
+  ],
+  "gitmoji": false,
+  "svg": "1f63a.svg"
+ },
+ {
+  "emoji": "😸",
+  "description": "grinning cat with smiling eyes",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "smile_cat"
+  ],
+  "gitmoji": false,
+  "svg": "1f638.svg"
+ },
+ {
+  "emoji": "😹",
+  "description": "cat with tears of joy",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "joy_cat"
+  ],
+  "gitmoji": false,
+  "svg": "1f639.svg"
+ },
+ {
+  "emoji": "😻",
+  "description": "smiling cat with heart-eyes",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "heart_eyes_cat"
+  ],
+  "gitmoji": false,
+  "svg": "1f63b.svg"
+ },
+ {
+  "emoji": "😼",
+  "description": "cat with wry smile",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "smirk_cat"
+  ],
+  "gitmoji": false,
+  "svg": "1f63c.svg"
+ },
+ {
+  "emoji": "😽",
+  "description": "kissing cat",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "kissing_cat"
+  ],
+  "gitmoji": false,
+  "svg": "1f63d.svg"
+ },
+ {
+  "emoji": "🙀",
+  "description": "weary cat",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "scream_cat"
+  ],
+  "gitmoji": false,
+  "svg": "1f640.svg"
+ },
+ {
+  "emoji": "😿",
+  "description": "crying cat",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "crying_cat_face"
+  ],
+  "gitmoji": false,
+  "svg": "1f63f.svg"
+ },
+ {
+  "emoji": "😾",
+  "description": "pouting cat",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "pouting_cat"
+  ],
+  "gitmoji": false,
+  "svg": "1f63e.svg"
+ },
+ {
+  "emoji": "🙈",
+  "description": "see-no-evil monkey",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "see_no_evil"
+  ],
+  "gitmoji": true,
+  "svg": "1f648.svg"
+ },
+ {
+  "emoji": "🙉",
+  "description": "hear-no-evil monkey",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "hear_no_evil"
+  ],
+  "gitmoji": false,
+  "svg": "1f649.svg"
+ },
+ {
+  "emoji": "🙊",
+  "description": "speak-no-evil monkey",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "speak_no_evil"
+  ],
+  "gitmoji": false,
+  "svg": "1f64a.svg"
+ },
+ {
+  "emoji": "💌",
+  "description": "love letter",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "love_letter"
+  ],
+  "gitmoji": false,
+  "svg": "1f48c.svg"
+ },
+ {
+  "emoji": "💘",
+  "description": "heart with arrow",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "cupid"
+  ],
+  "gitmoji": false,
+  "svg": "1f498.svg"
+ },
+ {
+  "emoji": "💝",
+  "description": "heart with ribbon",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "gift_heart"
+  ],
+  "gitmoji": false,
+  "svg": "1f49d.svg"
+ },
+ {
+  "emoji": "💖",
+  "description": "sparkling heart",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "sparkling_heart"
+  ],
+  "gitmoji": false,
+  "svg": "1f496.svg"
+ },
+ {
+  "emoji": "💗",
+  "description": "growing heart",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "heartpulse"
+  ],
+  "gitmoji": false,
+  "svg": "1f497.svg"
+ },
+ {
+  "emoji": "💓",
+  "description": "beating heart",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "heartbeat"
+  ],
+  "gitmoji": false,
+  "svg": "1f493.svg"
+ },
+ {
+  "emoji": "💞",
+  "description": "revolving hearts",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "revolving_hearts"
+  ],
+  "gitmoji": false,
+  "svg": "1f49e.svg"
+ },
+ {
+  "emoji": "💕",
+  "description": "two hearts",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "two_hearts"
+  ],
+  "gitmoji": false,
+  "svg": "1f495.svg"
+ },
+ {
+  "emoji": "💟",
+  "description": "heart decoration",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "heart_decoration"
+  ],
+  "gitmoji": false,
+  "svg": "1f49f.svg"
+ },
+ {
+  "emoji": "❣️",
+  "description": "heart exclamation",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "heavy_heart_exclamation"
+  ],
+  "gitmoji": false,
+  "svg": "2763.svg"
+ },
+ {
+  "emoji": "💔",
+  "description": "broken heart",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "broken_heart"
+  ],
+  "gitmoji": false,
+  "svg": "1f494.svg"
+ },
+ {
+  "emoji": "❤️‍🔥",
+  "description": "heart on fire",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "heart_on_fire"
+  ],
+  "gitmoji": false,
+  "svg": "2764-fe0f-200d-1f525.svg"
+ },
+ {
+  "emoji": "❤️‍🩹",
+  "description": "mending heart",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "mending_heart"
+  ],
+  "gitmoji": false,
+  "svg": "2764-fe0f-200d-1fa79.svg"
+ },
+ {
+  "emoji": "❤️",
+  "description": "red heart",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "heart"
+  ],
+  "gitmoji": false,
+  "svg": "2764.svg"
+ },
+ {
+  "emoji": "🩷",
+  "description": "pink heart",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "pink_heart"
+  ],
+  "gitmoji": false,
+  "svg": "1fa77.svg"
+ },
+ {
+  "emoji": "🧡",
+  "description": "orange heart",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "orange_heart"
+  ],
+  "gitmoji": false,
+  "svg": "1f9e1.svg"
+ },
+ {
+  "emoji": "💛",
+  "description": "yellow heart",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "yellow_heart"
+  ],
+  "gitmoji": false,
+  "svg": "1f49b.svg"
+ },
+ {
+  "emoji": "💚",
+  "description": "green heart",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "green_heart"
+  ],
+  "gitmoji": true,
+  "svg": "1f49a.svg"
+ },
+ {
+  "emoji": "💙",
+  "description": "blue heart",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "blue_heart"
+  ],
+  "gitmoji": false,
+  "svg": "1f499.svg"
+ },
+ {
+  "emoji": "🩵",
+  "description": "light blue heart",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "light_blue_heart"
+  ],
+  "gitmoji": false,
+  "svg": "1fa75.svg"
+ },
+ {
+  "emoji": "💜",
+  "description": "purple heart",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "purple_heart"
+  ],
+  "gitmoji": false,
+  "svg": "1f49c.svg"
+ },
+ {
+  "emoji": "🤎",
+  "description": "brown heart",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "brown_heart"
+  ],
+  "gitmoji": false,
+  "svg": "1f90e.svg"
+ },
+ {
+  "emoji": "🖤",
+  "description": "black heart",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "black_heart"
+  ],
+  "gitmoji": false,
+  "svg": "1f5a4.svg"
+ },
+ {
+  "emoji": "🩶",
+  "description": "grey heart",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "grey_heart"
+  ],
+  "gitmoji": false,
+  "svg": "1fa76.svg"
+ },
+ {
+  "emoji": "🤍",
+  "description": "white heart",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "white_heart"
+  ],
+  "gitmoji": false,
+  "svg": "1f90d.svg"
+ },
+ {
+  "emoji": "💋",
+  "description": "kiss mark",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "kiss"
+  ],
+  "gitmoji": false,
+  "svg": "1f48b.svg"
+ },
+ {
+  "emoji": "💯",
+  "description": "hundred points",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "100"
+  ],
+  "gitmoji": false,
+  "svg": "1f4af.svg"
+ },
+ {
+  "emoji": "💢",
+  "description": "anger symbol",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "anger"
+  ],
+  "gitmoji": false,
+  "svg": "1f4a2.svg"
+ },
+ {
+  "emoji": "💥",
+  "description": "collision",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "boom",
+   "collision"
+  ],
+  "gitmoji": true,
+  "svg": "1f4a5.svg"
+ },
+ {
+  "emoji": "💫",
+  "description": "dizzy",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "dizzy"
+  ],
+  "gitmoji": true,
+  "svg": "1f4ab.svg"
+ },
+ {
+  "emoji": "💦",
+  "description": "sweat droplets",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "sweat_drops"
+  ],
+  "gitmoji": false,
+  "svg": "1f4a6.svg"
+ },
+ {
+  "emoji": "💨",
+  "description": "dashing away",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "dash"
+  ],
+  "gitmoji": false,
+  "svg": "1f4a8.svg"
+ },
+ {
+  "emoji": "🕳️",
+  "description": "hole",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "hole"
+  ],
+  "gitmoji": false,
+  "svg": "1f573.svg"
+ },
+ {
+  "emoji": "💬",
+  "description": "speech balloon",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "speech_balloon"
+  ],
+  "gitmoji": true,
+  "svg": "1f4ac.svg"
+ },
+ {
+  "emoji": "👁️‍🗨️",
+  "description": "eye in speech bubble",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "eye_speech_bubble"
+  ],
+  "gitmoji": false,
+  "svg": "1f441-200d-1f5e8.svg"
+ },
+ {
+  "emoji": "🗨️",
+  "description": "left speech bubble",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "left_speech_bubble"
+  ],
+  "gitmoji": false,
+  "svg": "1f5e8.svg"
+ },
+ {
+  "emoji": "🗯️",
+  "description": "right anger bubble",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "right_anger_bubble"
+  ],
+  "gitmoji": false,
+  "svg": "1f5ef.svg"
+ },
+ {
+  "emoji": "💭",
+  "description": "thought balloon",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "thought_balloon"
+  ],
+  "gitmoji": false,
+  "svg": "1f4ad.svg"
+ },
+ {
+  "emoji": "💤",
+  "description": "ZZZ",
+  "category": "Smileys & Emotion",
+  "shortcodes": [
+   "zzz"
+  ],
+  "gitmoji": false,
+  "svg": "1f4a4.svg"
+ },
+ {
+  "emoji": "👋",
+  "description": "waving hand",
+  "category": "People & Body",
+  "shortcodes": [
+   "wave"
+  ],
+  "gitmoji": false,
+  "svg": "1f44b.svg"
+ },
+ {
+  "emoji": "🤚",
+  "description": "raised back of hand",
+  "category": "People & Body",
+  "shortcodes": [
+   "raised_back_of_hand"
+  ],
+  "gitmoji": false,
+  "svg": "1f91a.svg"
+ },
+ {
+  "emoji": "🖐️",
+  "description": "hand with fingers splayed",
+  "category": "People & Body",
+  "shortcodes": [
+   "raised_hand_with_fingers_splayed"
+  ],
+  "gitmoji": false,
+  "svg": "1f590.svg"
+ },
+ {
+  "emoji": "✋",
+  "description": "raised hand",
+  "category": "People & Body",
+  "shortcodes": [
+   "hand",
+   "raised_hand"
+  ],
+  "gitmoji": false,
+  "svg": "270b.svg"
+ },
+ {
+  "emoji": "🫱",
+  "description": "rightwards hand",
+  "category": "People & Body",
+  "shortcodes": [
+   "rightwards_hand"
+  ],
+  "gitmoji": false,
+  "svg": "1faf1.svg"
+ },
+ {
+  "emoji": "🫲",
+  "description": "leftwards hand",
+  "category": "People & Body",
+  "shortcodes": [
+   "leftwards_hand"
+  ],
+  "gitmoji": false,
+  "svg": "1faf2.svg"
+ },
+ {
+  "emoji": "🫳",
+  "description": "palm down hand",
+  "category": "People & Body",
+  "shortcodes": [
+   "palm_down_hand"
+  ],
+  "gitmoji": false,
+  "svg": "1faf3.svg"
+ },
+ {
+  "emoji": "🫴",
+  "description": "palm up hand",
+  "category": "People & Body",
+  "shortcodes": [
+   "palm_up_hand"
+  ],
+  "gitmoji": false,
+  "svg": "1faf4.svg"
+ },
+ {
+  "emoji": "🫷",
+  "description": "leftwards pushing hand",
+  "category": "People & Body",
+  "shortcodes": [
+   "leftwards_pushing_hand"
+  ],
+  "gitmoji": false,
+  "svg": "1faf7.svg"
+ },
+ {
+  "emoji": "🫸",
+  "description": "rightwards pushing hand",
+  "category": "People & Body",
+  "shortcodes": [
+   "rightwards_pushing_hand"
+  ],
+  "gitmoji": false,
+  "svg": "1faf8.svg"
+ },
+ {
+  "emoji": "👌",
+  "description": "OK hand",
+  "category": "People & Body",
+  "shortcodes": [
+   "ok_hand"
+  ],
+  "gitmoji": false,
+  "svg": "1f44c.svg"
+ },
+ {
+  "emoji": "🤌",
+  "description": "pinched fingers",
+  "category": "People & Body",
+  "shortcodes": [
+   "pinched_fingers"
+  ],
+  "gitmoji": false,
+  "svg": "1f90c.svg"
+ },
+ {
+  "emoji": "🤏",
+  "description": "pinching hand",
+  "category": "People & Body",
+  "shortcodes": [
+   "pinching_hand"
+  ],
+  "gitmoji": false,
+  "svg": "1f90f.svg"
+ },
+ {
+  "emoji": "✌️",
+  "description": "victory hand",
+  "category": "People & Body",
+  "shortcodes": [
+   "v"
+  ],
+  "gitmoji": false,
+  "svg": "270c.svg"
+ },
+ {
+  "emoji": "🤞",
+  "description": "crossed fingers",
+  "category": "People & Body",
+  "shortcodes": [
+   "crossed_fingers"
+  ],
+  "gitmoji": false,
+  "svg": "1f91e.svg"
+ },
+ {
+  "emoji": "🫰",
+  "description": "hand with index finger and thumb crossed",
+  "category": "People & Body",
+  "shortcodes": [
+   "hand_with_index_finger_and_thumb_crossed"
+  ],
+  "gitmoji": false,
+  "svg": "1faf0.svg"
+ },
+ {
+  "emoji": "🤙",
+  "description": "call me hand",
+  "category": "People & Body",
+  "shortcodes": [
+   "call_me_hand"
+  ],
+  "gitmoji": false,
+  "svg": "1f919.svg"
+ },
+ {
+  "emoji": "👈",
+  "description": "backhand index pointing left",
+  "category": "People & Body",
+  "shortcodes": [
+   "point_left"
+  ],
+  "gitmoji": false,
+  "svg": "1f448.svg"
+ },
+ {
+  "emoji": "👉",
+  "description": "backhand index pointing right",
+  "category": "People & Body",
+  "shortcodes": [
+   "point_right"
+  ],
+  "gitmoji": false,
+  "svg": "1f449.svg"
+ },
+ {
+  "emoji": "👆",
+  "description": "backhand index pointing up",
+  "category": "People & Body",
+  "shortcodes": [
+   "point_up_2"
+  ],
+  "gitmoji": false,
+  "svg": "1f446.svg"
+ },
+ {
+  "emoji": "👇",
+  "description": "backhand index pointing down",
+  "category": "People & Body",
+  "shortcodes": [
+   "point_down"
+  ],
+  "gitmoji": false,
+  "svg": "1f447.svg"
+ },
+ {
+  "emoji": "☝️",
+  "description": "index pointing up",
+  "category": "People & Body",
+  "shortcodes": [
+   "point_up"
+  ],
+  "gitmoji": false,
+  "svg": "261d.svg"
+ },
+ {
+  "emoji": "🫵",
+  "description": "index pointing at the viewer",
+  "category": "People & Body",
+  "shortcodes": [
+   "index_pointing_at_the_viewer"
+  ],
+  "gitmoji": false,
+  "svg": "1faf5.svg"
+ },
+ {
+  "emoji": "👍",
+  "description": "thumbs up",
+  "category": "People & Body",
+  "shortcodes": [
+   "+1",
+   "thumbsup"
+  ],
+  "gitmoji": false,
+  "svg": "1f44d.svg"
+ },
+ {
+  "emoji": "👎",
+  "description": "thumbs down",
+  "category": "People & Body",
+  "shortcodes": [
+   "-1",
+   "thumbsdown"
+  ],
+  "gitmoji": false,
+  "svg": "1f44e.svg"
+ },
+ {
+  "emoji": "👏",
+  "description": "clapping hands",
+  "category": "People & Body",
+  "shortcodes": [
+   "clap"
+  ],
+  "gitmoji": false,
+  "svg": "1f44f.svg"
+ },
+ {
+  "emoji": "🙌",
+  "description": "raising hands",
+  "category": "People & Body",
+  "shortcodes": [
+   "raised_hands"
+  ],
+  "gitmoji": false,
+  "svg": "1f64c.svg"
+ },
+ {
+  "emoji": "🫶",
+  "description": "heart hands",
+  "category": "People & Body",
+  "shortcodes": [
+   "heart_hands"
+  ],
+  "gitmoji": false,
+  "svg": "1faf6.svg"
+ },
+ {
+  "emoji": "👐",
+  "description": "open hands",
+  "category": "People & Body",
+  "shortcodes": [
+   "open_hands"
+  ],
+  "gitmoji": false,
+  "svg": "1f450.svg"
+ },
+ {
+  "emoji": "🤝",
+  "description": "handshake",
+  "category": "People & Body",
+  "shortcodes": [
+   "handshake"
+  ],
+  "gitmoji": false,
+  "svg": "1f91d.svg"
+ },
+ {
+  "emoji": "🙏",
+  "description": "folded hands",
+  "category": "People & Body",
+  "shortcodes": [
+   "pray"
+  ],
+  "gitmoji": false,
+  "svg": "1f64f.svg"
+ },
+ {
+  "emoji": "✍️",
+  "description": "writing hand",
+  "category": "People & Body",
+  "shortcodes": [
+   "writing_hand"
+  ],
+  "gitmoji": false,
+  "svg": "270d.svg"
+ },
+ {
+  "emoji": "💪",
+  "description": "flexed biceps",
+  "category": "People & Body",
+  "shortcodes": [
+   "muscle"
+  ],
+  "gitmoji": false,
+  "svg": "1f4aa.svg"
+ },
+ {
+  "emoji": "🧠",
+  "description": "brain",
+  "category": "People & Body",
+  "shortcodes": [
+   "brain"
+  ],
+  "gitmoji": false,
+  "svg": "1f9e0.svg"
+ },
+ {
+  "emoji": "👀",
+  "description": "eyes",
+  "category": "People & Body",
+  "shortcodes": [
+   "eyes"
+  ],
+  "gitmoji": false,
+  "svg": "1f440.svg"
+ },
+ {
+  "emoji": "🧑‍💻",
+  "description": "technologist",
+  "category": "People & Body",
+  "shortcodes": [
+   "technologist"
+  ],
+  "gitmoji": true,
+  "svg": "1f9d1-200d-1f4bb.svg"
+ },
+ {
+  "emoji": "👷",
+  "description": "construction worker",
+  "category": "People & Body",
+  "shortcodes": [
+   "construction_worker"
+  ],
+  "gitmoji": true,
+  "svg": "1f477.svg"
+ },
+ {
+  "emoji": "👥",
+  "description": "busts in silhouette",
+  "category": "People & Body",
+  "shortcodes": [
+   "busts_in_silhouette"
+  ],
+  "gitmoji": true,
+  "svg": "1f465.svg"
+ },
+ {
+  "emoji": "🦖",
+  "description": "T-Rex",
+  "category": "Animals & Nature",
+  "shortcodes": [
+   "t-rex"
+  ],
+  "gitmoji": true,
+  "svg": "1f996.svg"
+ },
+ {
+  "emoji": "🐛",
+  "description": "bug",
+  "category": "Animals & Nature",
+  "shortcodes": [
+   "bug"
+  ],
+  "gitmoji": true,
+  "svg": "1f41b.svg"
+ },
+ {
+  "emoji": "🌱",
+  "description": "seedling",
+  "category": "Animals & Nature",
+  "shortcodes": [
+   "seedling"
+  ],
+  "gitmoji": true,
+  "svg": "1f331.svg"
+ },
+ {
+  "emoji": "🥚",
+  "description": "egg",
+  "category": "Food & Drink",
+  "shortcodes": [
+   "egg"
+  ],
+  "gitmoji": true,
+  "svg": "1f95a.svg"
+ },
+ {
+  "emoji": "🍱",
+  "description": "bento box",
+  "category": "Food & Drink",
+  "shortcodes": [
+   "bento"
+  ],
+  "gitmoji": true,
+  "svg": "1f371.svg"
+ },
+ {
+  "emoji": "🍻",
+  "description": "clinking beer mugs",
+  "category": "Food & Drink",
+  "shortcodes": [
+   "beers"
+  ],
+  "gitmoji": true,
+  "svg": "1f37b.svg"
+ },
+ {
+  "emoji": "🌐",
+  "description": "globe with meridians",
+  "category": "Travel & Places",
+  "shortcodes": [
+   "globe_with_meridians"
+  ],
+  "gitmoji": true,
+  "svg": "1f310.svg"
+ },
+ {
+  "emoji": "🏗️",
+  "description": "building construction",
+  "category": "Travel & Places",
+  "shortcodes": [
+   "building_construction"
+  ],
+  "gitmoji": true,
+  "svg": "1f3d7.svg"
+ },
+ {
+  "emoji": "🧱",
+  "description": "brick",
+  "category": "Travel & Places",
+  "shortcodes": [
+   "bricks"
+  ],
+  "gitmoji": true,
+  "svg": "1f9f1.svg"
+ },
+ {
+  "emoji": "🚑",
+  "description": "ambulance",
+  "category": "Travel & Places",
+  "shortcodes": [
+   "ambulance"
+  ],
+  "gitmoji": true,
+  "svg": "1f691.svg"
+ },
+ {
+  "emoji": "🚚",
+  "description": "delivery truck",
+  "category": "Travel & Places",
+  "shortcodes": [
+   "truck"
+  ],
+  "gitmoji": true,
+  "svg": "1f69a.svg"
+ },
+ {
+  "emoji": "🚨",
+  "description": "police car light",
+  "category": "Travel & Places",
+  "shortcodes": [
+   "rotating_light"
+  ],
+  "gitmoji": true,
+  "svg": "1f6a8.svg"
+ },
+ {
+  "emoji": "🚧",
+  "description": "construction",
+  "category": "Travel & Places",
+  "shortcodes": [
+   "construction",
+   "wip"
+  ],
+  "gitmoji": true,
+  "svg": "1f6a7.svg"
+ },
+ {
+  "emoji": "✈️",
+  "description": "airplane",
+  "category": "Travel & Places",
+  "shortcodes": [
+   "airplane"
+  ],
+  "gitmoji": true,
+  "svg": "2708.svg"
+ },
+ {
+  "emoji": "🚀",
+  "description": "rocket",
+  "category": "Travel & Places",
+  "shortcodes": [
+   "rocket"
+  ],
+  "gitmoji": true,
+  "svg": "1f680.svg"
+ },
+ {
+  "emoji": "⚡",
+  "description": "high voltage",
+  "category": "Travel & Places",
+  "shortcodes": [
+   "zap"
+  ],
+  "gitmoji": true,
+  "svg": "26a1.svg"
+ },
+ {
+  "emoji": "🔥",
+  "description": "fire",
+  "category": "Travel & Places",
+  "shortcodes": [
+   "fire"
+  ],
+  "gitmoji": true,
+  "svg": "1f525.svg"
+ },
+ {
+  "emoji": "✨",
+  "description": "sparkles",
+  "category": "Activities",
+  "shortcodes": [
+   "sparkles"
+  ],
+  "gitmoji": true,
+  "svg": "2728.svg"
+ },
+ {
+  "emoji": "🎉",
+  "description": "party popper",
+  "category": "Activities",
+  "shortcodes": [
+   "tada"
+  ],
+  "gitmoji": true,
+  "svg": "1f389.svg"
+ },
+ {
+  "emoji": "🥅",
+  "description": "goal net",
+  "category": "Activities",
+  "shortcodes": [
+   "goal_net"
+  ],
+  "gitmoji": true,
+  "svg": "1f945.svg"
+ },
+ {
+  "emoji": "🎨",
+  "description": "artist palette",
+  "category": "Activities",
+  "shortcodes": [
+   "art"
+  ],
+  "gitmoji": true,
+  "svg": "1f3a8.svg"
+ },
+ {
+  "emoji": "🧵",
+  "description": "thread",
+  "category": "Activities",
+  "shortcodes": [
+   "thread"
+  ],
+  "gitmoji": true,
+  "svg": "1f9f5.svg"
+ },
+ {
+  "emoji": "🦺",
+  "description": "safety vest",
+  "category": "Objects",
+  "shortcodes": [
+   "safety_vest"
+  ],
+  "gitmoji": true,
+  "svg": "1f9ba.svg"
+ },
+ {
+  "emoji": "👔",
+  "description": "necktie",
+  "category": "Objects",
+  "shortcodes": [
+   "necktie"
+  ],
+  "gitmoji": true,
+  "svg": "1f454.svg"
+ },
+ {
+  "emoji": "💄",
+  "description": "lipstick",
+  "category": "Objects",
+  "shortcodes": [
+   "lipstick"
+  ],
+  "gitmoji": true,
+  "svg": "1f484.svg"
+ },
+ {
+  "emoji": "🔇",
+  "description": "muted speaker",
+  "category": "Objects",
+  "shortcodes": [
+   "mute"
+  ],
+  "gitmoji": true,
+  "svg": "1f507.svg"
+ },
+ {
+  "emoji": "🔊",
+  "description": "speaker high volume",
+  "category": "Objects",
+  "shortcodes": [
+   "loud_sound"
+  ],
+  "gitmoji": true,
+  "svg": "1f50a.svg"
+ },
+ {
+  "emoji": "📱",
+  "description": "mobile phone",
+  "category": "Objects",
+  "shortcodes": [
+   "iphone"
+  ],
+  "gitmoji": true,
+  "svg": "1f4f1.svg"
+ },
+ {
+  "emoji": "📸",
+  "description": "camera with flash",
+  "category": "Objects",
+  "shortcodes": [
+   "camera_flash"
+  ],
+  "gitmoji": true,
+  "svg": "1f4f8.svg"
+ },
+ {
+  "emoji": "🔍",
+  "description": "magnifying glass tilted left",
+  "category": "Objects",
+  "shortcodes": [
+   "mag"
+  ],
+  "gitmoji": true,
+  "svg": "1f50d.svg"
+ },
+ {
+  "emoji": "💡",
+  "description": "light bulb",
+  "category": "Objects",
+  "shortcodes": [
+   "bulb"
+  ],
+  "gitmoji": true,
+  "svg": "1f4a1.svg"
+ },
+ {
+  "emoji": "📄",
+  "description": "page facing up",
+  "category": "Objects",
+  "shortcodes": [
+   "page_facing_up"
+  ],
+  "gitmoji": true,
+  "svg": "1f4c4.svg"
+ },
+ {
+  "emoji": "🔖",
+  "description": "bookmark",
+  "category": "Objects",
+  "shortcodes": [
+   "bookmark"
+  ],
+  "gitmoji": true,
+  "svg": "1f516.svg"
+ },
+ {
+  "emoji": "🏷️",
+  "description": "label",
+  "category": "Objects",
+  "shortcodes": [
+   "label"
+  ],
+  "gitmoji": true,
+  "svg": "1f3f7.svg"
+ },
+ {
+  "emoji": "💸",
+  "description": "money with wings",
+  "category": "Objects",
+  "shortcodes": [
+   "money_with_wings"
+  ],
+  "gitmoji": true,
+  "svg": "1f4b8.svg"
+ },
+ {
+  "emoji": "📦",
+  "description": "package",
+  "category": "Objects",
+  "shortcodes": [
+   "package"
+  ],
+  "gitmoji": true,
+  "svg": "1f4e6.svg"
+ },
+ {
+  "emoji": "✏️",
+  "description": "pencil",
+  "category": "Objects",
+  "shortcodes": [
+   "pencil2"
+  ],
+  "gitmoji": true,
+  "svg": "270f.svg"
+ },
+ {
+  "emoji": "📝",
+  "description": "memo",
+  "category": "Objects",
+  "shortcodes": [
+   "memo",
+   "pencil"
+  ],
+  "gitmoji": true,
+  "svg": "1f4dd.svg"
+ },
+ {
+  "emoji": "📈",
+  "description": "chart increasing",
+  "category": "Objects",
+  "shortcodes": [
+   "chart_with_upwards_trend"
+  ],
+  "gitmoji": true,
+  "svg": "1f4c8.svg"
+ },
+ {
+  "emoji": "📌",
+  "description": "pushpin",
+  "category": "Objects",
+  "shortcodes": [
+   "pushpin"
+  ],
+  "gitmoji": true,
+  "svg": "1f4cc.svg"
+ },
+ {
+  "emoji": "🗃️",
+  "description": "card file box",
+  "category": "Objects",
+  "shortcodes": [
+   "card_file_box"
+  ],
+  "gitmoji": true,
+  "svg": "1f5c3.svg"
+ },
+ {
+  "emoji": "🗑️",
+  "description": "wastebasket",
+  "category": "Objects",
+  "shortcodes": [
+   "wastebasket"
+  ],
+  "gitmoji": true,
+  "svg": "1f5d1.svg"
+ },
+ {
+  "emoji": "🔒",
+  "description": "locked",
+  "category": "Objects",
+  "shortcodes": [
+   "lock"
+  ],
+  "gitmoji": true,
+  "svg": "1f512.svg"
+ },
+ {
+  "emoji": "🔐",
+  "description": "locked with key",
+  "category": "Objects",
+  "shortcodes": [
+   "closed_lock_with_key"
+  ],
+  "gitmoji": true,
+  "svg": "1f510.svg"
+ },
+ {
+  "emoji": "🔨",
+  "description": "hammer",
+  "category": "Objects",
+  "shortcodes": [
+   "hammer"
+  ],
+  "gitmoji": true,
+  "svg": "1f528.svg"
+ },
+ {
+  "emoji": "🔧",
+  "description": "wrench",
+  "category": "Objects",
+  "shortcodes": [
+   "wrench"
+  ],
+  "gitmoji": true,
+  "svg": "1f527.svg"
+ },
+ {
+  "emoji": "⚗️",
+  "description": "alembic",
+  "category": "Objects",
+  "shortcodes": [
+   "alembic"
+  ],
+  "gitmoji": true,
+  "svg": "2697.svg"
+ },
+ {
+  "emoji": "🧪",
+  "description": "test tube",
+  "category": "Objects",
+  "shortcodes": [
+   "test_tube"
+  ],
+  "gitmoji": true,
+  "svg": "1f9ea.svg"
+ },
+ {
+  "emoji": "🩹",
+  "description": "adhesive bandage",
+  "category": "Objects",
+  "shortcodes": [
+   "adhesive_bandage"
+  ],
+  "gitmoji": true,
+  "svg": "1fa79.svg"
+ },
+ {
+  "emoji": "🩺",
+  "description": "stethoscope",
+  "category": "Objects",
+  "shortcodes": [
+   "stethoscope"
+  ],
+  "gitmoji": true,
+  "svg": "1fa7a.svg"
+ },
+ {
+  "emoji": "⚰️",
+  "description": "coffin",
+  "category": "Objects",
+  "shortcodes": [
+   "coffin"
+  ],
+  "gitmoji": true,
+  "svg": "26b0.svg"
+ },
+ {
+  "emoji": "♿",
+  "description": "wheelchair symbol",
+  "category": "Symbols",
+  "shortcodes": [
+   "wheelchair"
+  ],
+  "gitmoji": true,
+  "svg": "267f.svg"
+ },
+ {
+  "emoji": "🛂",
+  "description": "passport control",
+  "category": "Symbols",
+  "shortcodes": [
+   "passport_control"
+  ],
+  "gitmoji": true,
+  "svg": "1f6c2.svg"
+ },
+ {
+  "emoji": "⚠️",
+  "description": "warning",
+  "category": "Symbols",
+  "shortcodes": [
+   "warning"
+  ],
+  "gitmoji": false,
+  "svg": "26a0.svg"
+ },
+ {
+  "emoji": "🚸",
+  "description": "children crossing",
+  "category": "Symbols",
+  "shortcodes": [
+   "children_crossing"
+  ],
+  "gitmoji": true,
+  "svg": "1f6b8.svg"
+ },
+ {
+  "emoji": "⛔",
+  "description": "no entry",
+  "category": "Symbols",
+  "shortcodes": [
+   "no_entry"
+  ],
+  "gitmoji": false,
+  "svg": "26d4.svg"
+ },
+ {
+  "emoji": "⬆️",
+  "description": "up arrow",
+  "category": "Symbols",
+  "shortcodes": [
+   "arrow_up"
+  ],
+  "gitmoji": true,
+  "svg": "2b06.svg"
+ },
+ {
+  "emoji": "⬇️",
+  "description": "down arrow",
+  "category": "Symbols",
+  "shortcodes": [
+   "arrow_down"
+  ],
+  "gitmoji": true,
+  "svg": "2b07.svg"
+ },
+ {
+  "emoji": "🔀",
+  "description": "shuffle tracks button",
+  "category": "Symbols",
+  "shortcodes": [
+   "twisted_rightwards_arrows"
+  ],
+  "gitmoji": true,
+  "svg": "1f500.svg"
+ },
+ {
+  "emoji": "⏪",
+  "description": "fast reverse button",
+  "category": "Symbols",
+  "shortcodes": [
+   "rewind"
+  ],
+  "gitmoji": true,
+  "svg": "23ea.svg"
+ },
+ {
+  "emoji": "➕",
+  "description": "plus",
+  "category": "Symbols",
+  "shortcodes": [
+   "heavy_plus_sign"
+  ],
+  "gitmoji": true,
+  "svg": "2795.svg"
+ },
+ {
+  "emoji": "➖",
+  "description": "minus",
+  "category": "Symbols",
+  "shortcodes": [
+   "heavy_minus_sign"
+  ],
+  "gitmoji": true,
+  "svg": "2796.svg"
+ },
+ {
+  "emoji": "‼️",
+  "description": "double exclamation mark",
+  "category": "Symbols",
+  "shortcodes": [
+   "bangbang"
+  ],
+  "gitmoji": false,
+  "svg": "203c.svg"
+ },
+ {
+  "emoji": "⁉️",
+  "description": "exclamation question mark",
+  "category": "Symbols",
+  "shortcodes": [
+   "interrobang"
+  ],
+  "gitmoji": false,
+  "svg": "2049.svg"
+ },
+ {
+  "emoji": "❓",
+  "description": "red question mark",
+  "category": "Symbols",
+  "shortcodes": [
+   "question"
+  ],
+  "gitmoji": false,
+  "svg": "2753.svg"
+ },
+ {
+  "emoji": "❔",
+  "description": "white question mark",
+  "category": "Symbols",
+  "shortcodes": [
+   "grey_question"
+  ],
+  "gitmoji": false,
+  "svg": "2754.svg"
+ },
+ {
+  "emoji": "❕",
+  "description": "white exclamation mark",
+  "category": "Symbols",
+  "shortcodes": [
+   "grey_exclamation"
+  ],
+  "gitmoji": false,
+  "svg": "2755.svg"
+ },
+ {
+  "emoji": "❗",
+  "description": "red exclamation mark",
+  "category": "Symbols",
+  "shortcodes": [
+   "exclamation",
+   "heavy_exclamation_mark"
+  ],
+  "gitmoji": false,
+  "svg": "2757.svg"
+ },
+ {
+  "emoji": "♻️",
+  "description": "recycling symbol",
+  "category": "Symbols",
+  "shortcodes": [
+   "recycle"
+  ],
+  "gitmoji": true,
+  "svg": "267b.svg"
+ },
+ {
+  "emoji": "⭕",
+  "description": "hollow red circle",
+  "category": "Symbols",
+  "shortcodes": [
+   "o"
+  ],
+  "gitmoji": false,
+  "svg": "2b55.svg"
+ },
+ {
+  "emoji": "✅",
+  "description": "check mark button",
+  "category": "Symbols",
+  "shortcodes": [
+   "white_check_mark",
+   "check"
+  ],
+  "gitmoji": true,
+  "svg": "2705.svg"
+ },
+ {
+  "emoji": "✔️",
+  "description": "check mark",
+  "category": "Symbols",
+  "shortcodes": [
+   "heavy_check_mark"
+  ],
+  "gitmoji": false,
+  "svg": "2714.svg"
+ },
+ {
+  "emoji": "❌",
+  "description": "cross mark",
+  "category": "Symbols",
+  "shortcodes": [
+   "x",
+   "cross"
+  ],
+  "gitmoji": false,
+  "svg": "274c.svg"
+ },
+ {
+  "emoji": "❎",
+  "description": "cross mark button",
+  "category": "Symbols",
+  "shortcodes": [
+   "negative_squared_cross_mark"
+  ],
+  "gitmoji": false,
+  "svg": "274e.svg"
+ },
+ {
+  "emoji": "ℹ️",
+  "description": "information",
+  "category": "Symbols",
+  "shortcodes": [
+   "information_source",
+   "info"
+  ],
+  "gitmoji": false,
+  "svg": "2139.svg"
+ },
+ {
+  "emoji": "Ⓜ️",
+  "description": "circled M",
+  "category": "Symbols",
+  "shortcodes": [
+   "m"
+  ],
+  "gitmoji": false,
+  "svg": "24c2.svg"
+ },
+ {
+  "emoji": "🔴",
+  "description": "red circle",
+  "category": "Symbols",
+  "shortcodes": [
+   "red_circle"
+  ],
+  "gitmoji": false,
+  "svg": "1f534.svg"
+ },
+ {
+  "emoji": "🟠",
+  "description": "orange circle",
+  "category": "Symbols",
+  "shortcodes": [
+   "orange_circle"
+  ],
+  "gitmoji": false,
+  "svg": "1f7e0.svg"
+ },
+ {
+  "emoji": "🟡",
+  "description": "yellow circle",
+  "category": "Symbols",
+  "shortcodes": [
+   "yellow_circle"
+  ],
+  "gitmoji": false,
+  "svg": "1f7e1.svg"
+ },
+ {
+  "emoji": "🟢",
+  "description": "green circle",
+  "category": "Symbols",
+  "shortcodes": [
+   "green_circle"
+  ],
+  "gitmoji": false,
+  "svg": "1f7e2.svg"
+ },
+ {
+  "emoji": "🔵",
+  "description": "blue circle",
+  "category": "Symbols",
+  "shortcodes": [
+   "large_blue_circle"
+  ],
+  "gitmoji": false,
+  "svg": "1f535.svg"
+ },
+ {
+  "emoji": "🟣",
+  "description": "purple circle",
+  "category": "Symbols",
+  "shortcodes": [
+   "purple_circle"
+  ],
+  "gitmoji": false,
+  "svg": "1f7e3.svg"
+ },
+ {
+  "emoji": "🟤",
+  "description": "brown circle",
+  "category": "Symbols",
+  "shortcodes": [
+   "brown_circle"
+  ],
+  "gitmoji": false,
+  "svg": "1f7e4.svg"
+ },
+ {
+  "emoji": "⚫",
+  "description": "black circle",
+  "category": "Symbols",
+  "shortcodes": [
+   "black_circle"
+  ],
+  "gitmoji": false,
+  "svg": "26ab.svg"
+ },
+ {
+  "emoji": "⚪",
+  "description": "white circle",
+  "category": "Symbols",
+  "shortcodes": [
+   "white_circle"
+  ],
+  "gitmoji": false,
+  "svg": "26aa.svg"
+ },
+ {
+  "emoji": "🚩",
+  "description": "triangular flag",
+  "category": "Flags",
+  "shortcodes": [
+   "triangular_flag_on_post"
+  ],
+  "gitmoji": true,
+  "svg": "1f6a9.svg"
+ }
+]
